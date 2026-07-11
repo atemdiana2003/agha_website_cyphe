@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stay updated with AGHA's latest news, press releases, blog posts, and media coverage.">
+    <meta name="keywords" content="AGHA, news, press releases, blog, media, updates">
+    <meta name="author" content="AGHA">
+    <meta name="theme-color" content="#2F80FF">
+    
+    <title>Newsroom - AGHA</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/themes.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">AGHA</div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar__container">
+            <a href="index.html" class="navbar__logo" aria-label="AGHA Home">
+                <img src="assets/images/logo.png" alt="AGHA Logo" class="navbar__logo-img">
+            </a>
+            
+            <ul class="navbar__menu">
+                <li><a href="index.html" class="navbar__link">Home</a></li>
+                <li><a href="about.html" class="navbar__link">About</a></li>
+                <li><a href="products.html" class="navbar__link">Products</a></li>
+                <li><a href="services.html" class="navbar__link">Services</a></li>
+                <li><a href="impact.html" class="navbar__link">Impact</a></li>
+                <li><a href="careers.html" class="navbar__link">Careers</a></li>
+                <li><a href="newsroom.html" class="navbar__link navbar__link--active">Newsroom</a></li>
+                <li><a href="contact.html" class="navbar__link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-toggle__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                            </svg>
+                        </span>
+                    </button>
+                </li>
+            </ul>
+            
+            <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <div class="navbar__overlay"></div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="section section--hero" id="hero">
+        <div class="hero__background">
+            <div class="hero__blob hero__blob--1"></div>
+            <div class="hero__blob hero__blob--2"></div>
+            <div class="hero__blob hero__blob--3"></div>
+        </div>
+        
+        <div class="container container--content">
+            <div class="grid grid--2 flex--center">
+                <div class="hero__content text-center">
+                    <h1 class="reveal">
+                        <span class="text-gradient">Newsroom</span>
+                    </h1>
+                    <p class="section__description reveal" style="max-width: 700px; margin: 0 auto var(--space-6);">
+                        Stay updated with the latest news, press releases, and stories from AGHA. Discover what's happening in our world of innovation.
+                    </p>
+                </div>
+                <div class="hero__symbol reveal">
+                    <img src="symbol.png" alt="AGHA Symbol" class="hero__logo-img">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Featured News -->
+    <section class="section" id="featured" style="padding-top: var(--space-20);">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Featured</p>
+                <h2 class="section__title">Latest <span class="text-gradient">Headlines</span></h2>
+            </div>
+            
+            <div class="grid grid--2">
+                <div class="card hover-lift reveal">
+                    <img src="https://images.unsplash.com/photo-1569025690938-a00729c9e1f9?w=600&h=300&fit=crop" alt="AGHA Innovation Award" style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--space-4);">
+                    <div style="display: flex; gap: var(--space-2); margin-bottom: var(--space-2);">
+                        <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue);">Press Release</span>
+                        <span style="font-size: 0.875rem; color: #666;">January 15, 2026</span>
+                    </div>
+                    <h3 style="margin-bottom: var(--space-2);">AGHA Receives International Innovation Award for Community Impact</h3>
+                    <p class="card__description mb-3">AGHA has been recognized with the prestigious Global Innovation Award for our transformative work in communities across the region.</p>
+                    <a href="#" class="card__link">
+                        Read More
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=300&fit=crop" alt="AGHA Expansion" style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: var(--space-4);">
+                    <div style="display: flex; gap: var(--space-2); margin-bottom: var(--space-2);">
+                        <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue);">Company News</span>
+                        <span style="font-size: 0.875rem; color: #666;">January 10, 2026</span>
+                    </div>
+                    <h3 style="margin-bottom: var(--space-2);">AGHA Expands Operations to Serve 50 Communities</h3>
+                    <p class="card__description mb-3">We're excited to announce that AGHA now serves 50 communities, marking a significant milestone in our growth journey.</p>
+                    <a href="#" class="card__link">
+                        Read More
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- News Categories -->
+    <section class="section bg-soft-gray" id="categories">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Categories</p>
+                <h2 class="section__title">Browse by <span class="text-gradient">Topic</span></h2>
+            </div>
+            
+            <div class="grid grid--4">
+                <div class="card hover-lift reveal text-center">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Press Releases</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Official announcements</p>
+                </div>
+                
+                <div class="card hover-lift reveal text-center">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Blog</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Insights and stories</p>
+                </div>
+                
+                <div class="card hover-lift reveal text-center">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Media Coverage</h4>
+                    <p style="font-size: 0.875rem; color: #666;">News about AGHA</p>
+                </div>
+                
+                <div class="card hover-lift reveal text-center">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                            <polyline points="2 17 12 22 22 17"/>
+                            <polyline points="2 12 12 17 22 12"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Events</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Upcoming and past events</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Recent News -->
+    <section class="section" id="recent">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Recent News</p>
+                <h2 class="section__title">Latest <span class="text-gradient">Updates</span></h2>
+            </div>
+            
+            <div class="grid grid--3">
+                <div class="card hover-lift reveal">
+                    <div style="height: 150px; background: var(--gradient-primary); border-radius: var(--radius-md); margin-bottom: var(--space-3); display: flex; align-items: center; justify-content: center;">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"/>
+                            <polyline points="8 6 2 12 8 18"/>
+                        </svg>
+                    </div>
+                    <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Product</span>
+                    <h3 style="margin-bottom: var(--space-2); font-size: 1.125rem;">Civil Master 2.0 Launches with New Features</h3>
+                    <p style="font-size: 0.875rem; color: #666; margin-bottom: var(--space-2);">January 5, 2026</p>
+                    <a href="contact.html?subject=News: Civil Master 2.0 Launch" class="card__link" style="font-size: 0.875rem;">
+                        Read More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div style="height: 150px; background: var(--gradient-primary); border-radius: var(--radius-md); margin-bottom: var(--space-3); display: flex; align-items: center; justify-content: center;">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Team</span>
+                    <h3 style="margin-bottom: var(--space-2); font-size: 1.125rem;">AGHA Welcomes New Chief Technology Officer</h3>
+                    <p style="font-size: 0.875rem; color: #666; margin-bottom: var(--space-2);">December 28, 2025</p>
+                    <a href="contact.html?subject=News: New CTO" class="card__link" style="font-size: 0.875rem;">
+                        Read More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div style="height: 150px; background: var(--gradient-primary); border-radius: var(--radius-md); margin-bottom: var(--space-3); display: flex; align-items: center; justify-content: center;">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Impact</span>
+                    <h3 style="margin-bottom: var(--space-2); font-size: 1.125rem;">Training Program Reaches 10,000 Students Milestone</h3>
+                    <p style="font-size: 0.875rem; color: #666; margin-bottom: var(--space-2);">December 20, 2025</p>
+                    <a href="contact.html?subject=News: Training Milestone" class="card__link" style="font-size: 0.875rem;">
+                        Read More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div style="height: 150px; background: var(--gradient-primary); border-radius: var(--radius-md); margin-bottom: var(--space-3); display: flex; align-items: center; justify-content: center;">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                        </svg>
+                    </div>
+                    <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Partnership</span>
+                    <h3 style="margin-bottom: var(--space-2); font-size: 1.125rem;">Strategic Partnership with Regional Government</h3>
+                    <p style="font-size: 0.875rem; color: #666; margin-bottom: var(--space-2);">December 15, 2025</p>
+                    <a href="contact.html?subject=News: Government Partnership" class="card__link" style="font-size: 0.875rem;">
+                        Read More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div style="height: 150px; background: var(--gradient-primary); border-radius: var(--radius-md); margin-bottom: var(--space-3); display: flex; align-items: center; justify-content: center;">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <path d="M12 20h9"/>
+                            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                        </svg>
+                    </div>
+                    <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Blog</span>
+                    <h3 style="margin-bottom: var(--space-2); font-size: 1.125rem;">Building Digital Infrastructure for Rural Communities</h3>
+                    <p style="font-size: 0.875rem; color: #666; margin-bottom: var(--space-2);">December 10, 2025</p>
+                    <a href="#" class="card__link" style="font-size: 0.875rem;">
+                        Read More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div style="height: 150px; background: var(--gradient-primary); border-radius: var(--radius-md); margin-bottom: var(--space-3); display: flex; align-items: center; justify-content: center;">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                    </div>
+                    <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Award</span>
+                    <h3 style="margin-bottom: var(--space-2); font-size: 1.125rem;">AGHA Named Top Tech Startup of the Year</h3>
+                    <p style="font-size: 0.875rem; color: #666; margin-bottom: var(--space-2);">December 5, 2025</p>
+                    <a href="#" class="card__link" style="font-size: 0.875rem;">
+                        Read More
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Newsletter -->
+    <section class="section bg-soft-gray" id="newsletter">
+        <div class="container container--content">
+            <div class="card reveal" style="background: var(--gradient-primary); color: white; text-align: center;">
+                <div style="padding: var(--space-6);">
+                    <h2 style="color: white; margin-bottom: var(--space-2);">Stay Updated</h2>
+                    <p style="color: rgba(255,255,255,0.9); margin-bottom: var(--space-4); max-width: 500px; margin-left: auto; margin-right: auto;">Subscribe to our newsletter to receive the latest news, updates, and insights from AGHA.</p>
+                    <form class="form" id="newsletter-form">
+                        <div style="display: flex; gap: var(--space-2); max-width: 400px; margin: 0 auto;">
+                            <input type="email" name="email" placeholder="Enter your email" style="flex: 1; padding: var(--space-2) var(--space-3); border: none; border-radius: var(--radius-md); font-size: 1rem;" required>
+                            <button type="submit" class="btn" style="background: white; color: var(--color-primary-blue); border: none;">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container container--content">
+            <div class="footer__container">
+                <div class="footer__brand">
+                    <img src="assets/images/logo.png" alt="AGHA Logo" class="footer__logo">
+                    <p class="footer__description">Building digital solutions that transform communities and improve lives through innovation and technology.</p>
+                    <div class="footer__social">
+                        <a href="https://www.facebook.com/share/18WvGTKpFJ/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="https://x.com/agha237?s=11" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/civil-master-bb8795369?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        <a href="https://youtube.com/@civilmaster-r2i?si=H4EfSRiA9gNxaCHY" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.25 9.75 7.48 9.75 15.02" fill="white"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@agha.teq?_r=1&_t=ZN-97qCCKgM7y2" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="TikTok">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer__nav-title">Company</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="about.html" class="footer__nav-link">About Us</a></li>
+                        <li class="footer__nav-item"><a href="careers.html" class="footer__nav-link">Careers</a></li>
+                        <li class="footer__nav-item"><a href="newsroom.html" class="footer__nav-link">Newsroom</a></li>
+                        <li class="footer__nav-item"><a href="contact.html" class="footer__nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer__nav-title">Products</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">Civil Master</a></li>
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">TalkTrade</a></li>
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">Future Products</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer__nav-title">Services</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Software Development</a></li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Mobile Apps</a></li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Web Development</a></li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">UI/UX Design</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2026 AGHA. All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

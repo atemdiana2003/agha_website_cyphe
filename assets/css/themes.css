@@ -1,0 +1,245 @@
+/* ============================================
+   AGHA Corporate Website - Theme System
+   Light Mode & Dark Mode with Smooth Transitions
+   ============================================ */
+
+/* ============================================
+   Light Mode (Default)
+   ============================================ */
+
+:root {
+    /* Background Colors */
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #F5F7FA;
+    --bg-tertiary: #EEF2FF;
+    
+    /* Text Colors */
+    --text-primary: #0B0F3B;
+    --text-secondary: #4B5563;
+    --text-tertiary: #9CA3AF;
+    --text-inverse: #FFFFFF;
+    
+    /* Border Colors */
+    --border-primary: #E5E7EB;
+    --border-secondary: #D1D5DB;
+    
+    /* Card Background */
+    --card-bg: #FFFFFF;
+    --card-hover: #F9FAFB;
+    
+    /* Shadow Colors */
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================
+   Dark Mode
+   ============================================ */
+
+[data-theme="dark"] {
+    /* Background Colors */
+    --bg-primary: #0B0F3B;
+    --bg-secondary: #151945;
+    --bg-tertiary: #1A1E52;
+    
+    /* Text Colors */
+    --text-primary: #FFFFFF;
+    --text-secondary: #D1D5DB;
+    --text-tertiary: #9CA3AF;
+    --text-inverse: #0B0F3B;
+    
+    /* Border Colors */
+    --border-primary: #2D3748;
+    --border-secondary: #4A5568;
+    
+    /* Card Background */
+    --card-bg: #151945;
+    --card-hover: #1A1E52;
+    
+    /* Shadow Colors */
+    --shadow-color: rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================
+   Theme Toggle Button
+   ============================================ */
+
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-full);
+    background: var(--bg-secondary);
+    border: 2px solid var(--border-primary);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    color: var(--text-primary);
+}
+
+.theme-toggle:hover {
+    background: var(--bg-tertiary);
+    transform: scale(1.05);
+}
+
+.theme-toggle:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(47, 128, 255, 0.2);
+}
+
+.theme-toggle__icon {
+    width: 24px;
+    height: 24px;
+    transition: transform var(--transition-base);
+}
+
+.theme-toggle:hover .theme-toggle__icon {
+    transform: rotate(15deg);
+}
+
+/* ============================================
+   Apply Theme Variables to Elements
+   ============================================ */
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color var(--transition-slow), color var(--transition-slow);
+}
+
+/* Navbar Theme */
+.navbar {
+    background: rgba(255, 255, 255, 0.9);
+    transition: background-color var(--transition-slow);
+}
+
+[data-theme="dark"] .navbar {
+    background: rgba(11, 15, 59, 0.9);
+    border-bottom-color: var(--border-primary);
+}
+
+.navbar__link {
+    color: var(--text-primary);
+}
+
+/* Card Theme */
+.card {
+    background: var(--card-bg);
+    border-color: var(--border-primary);
+    transition: background-color var(--transition-slow), border-color var(--transition-slow);
+}
+
+.card:hover {
+    background: var(--card-hover);
+}
+
+/* Form Theme */
+.form__input,
+.form__textarea {
+    background: var(--bg-primary);
+    border-color: var(--border-primary);
+    color: var(--text-primary);
+    transition: background-color var(--transition-slow), border-color var(--transition-slow), color var(--transition-slow);
+}
+
+.form__input:focus,
+.form__textarea:focus {
+    background: var(--bg-primary);
+}
+
+.form__label {
+    color: var(--text-primary);
+}
+
+/* Section Theme */
+.bg-soft-gray {
+    background-color: var(--bg-secondary);
+    transition: background-color var(--transition-slow);
+}
+
+/* Footer Theme */
+.footer {
+    background: var(--color-deep-navy);
+}
+
+/* Button Theme */
+.btn--secondary {
+    color: var(--text-primary);
+    border-color: var(--border-primary);
+}
+
+.btn--secondary:hover {
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+/* ============================================
+   Prevent Flash on Page Load
+   ============================================ */
+
+/* Note: Theme initialization script is in theme.js to prevent flash on page load */
+
+/* ============================================
+   Smooth Theme Transition
+   ============================================ */
+
+* {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+}
+
+/* Exclude from transition for performance */
+*::before,
+*::after,
+img,
+video,
+iframe,
+canvas,
+svg {
+    transition: none !important;
+}
+
+/* ============================================
+   Reduced Motion Support
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+/* ============================================
+   High Contrast Mode Support
+   ============================================ */
+
+@media (prefers-contrast: high) {
+    :root {
+        --border-primary: #000000;
+        --border-secondary: #000000;
+    }
+    
+    [data-theme="dark"] {
+        --border-primary: #FFFFFF;
+        --border-secondary: #FFFFFF;
+    }
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+
+@media print {
+    .theme-toggle {
+        display: none;
+    }
+    
+    body {
+        background: white !important;
+        color: black !important;
+    }
+}

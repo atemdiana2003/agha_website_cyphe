@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join AGHA's team and build the future of technology. View open positions, learn about our culture, benefits, and hiring process.">
+    <meta name="keywords" content="AGHA, careers, jobs, hiring, employment, technology jobs">
+    <meta name="author" content="AGHA">
+    <meta name="theme-color" content="#2F80FF">
+    
+    <title>Careers - AGHA</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/themes.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">AGHA</div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar__container">
+            <a href="index.html" class="navbar__logo" aria-label="AGHA Home">
+                <img src="assets/images/logo.png" alt="AGHA Logo" class="navbar__logo-img">
+            </a>
+            
+            <ul class="navbar__menu">
+                <li><a href="index.html" class="navbar__link">Home</a></li>
+                <li><a href="about.html" class="navbar__link">About</a></li>
+                <li><a href="products.html" class="navbar__link">Products</a></li>
+                <li><a href="services.html" class="navbar__link">Services</a></li>
+                <li><a href="impact.html" class="navbar__link">Impact</a></li>
+                <li><a href="careers.html" class="navbar__link navbar__link--active">Careers</a></li>
+                <li><a href="newsroom.html" class="navbar__link">Newsroom</a></li>
+                <li><a href="contact.html" class="navbar__link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-toggle__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                            </svg>
+                        </span>
+                    </button>
+                </li>
+            </ul>
+            
+            <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <div class="navbar__overlay"></div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="section section--hero" id="hero">
+        <div class="hero__background">
+            <div class="hero__blob hero__blob--1"></div>
+            <div class="hero__blob hero__blob--2"></div>
+            <div class="hero__blob hero__blob--3"></div>
+        </div>
+        
+        <div class="container container--content">
+            <div class="grid grid--2 flex--center">
+                <div class="hero__content text-center">
+                    <h1 class="reveal">
+                        Build the <span class="text-gradient">Future</span> With Us
+                    </h1>
+                    <p class="section__description reveal" style="max-width: 700px; margin: 0 auto var(--space-6);">
+                        Join a team of innovators, dreamers, and builders working to transform communities through technology. Your next adventure starts here.
+                    </p>
+                    <div class="hero__buttons flex flex--center flex--wrap gap-4 reveal">
+                        <a href="#open-positions" class="btn btn--primary btn--large btn-animated ripple">
+                            View Open Positions
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                        <a href="#culture" class="btn btn--secondary btn--large">
+                            Our Culture
+                        </a>
+                    </div>
+                </div>
+                <div class="hero__symbol reveal">
+                    <img src="symbol.png" alt="AGHA Symbol" class="hero__logo-img">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Why Join Us -->
+    <section class="section" id="why-join">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Why AGHA</p>
+                <h2 class="section__title">More Than Just a <span class="text-gradient">Job</span></h2>
+                <p class="section__description">Discover what makes AGHA a special place to build your career.</p>
+            </div>
+            
+            <div class="grid grid--3">
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Meaningful Impact</h3>
+                    <p class="card__description">Work on projects that transform communities and improve lives. See the direct impact of your work every day.</p>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Collaborative Culture</h3>
+                    <p class="card__description">Join a supportive team that values collaboration, learning, and mutual growth. We succeed together.</p>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Global Opportunities</h3>
+                    <p class="card__description">Work with diverse teams across regions and gain international experience in a growing organization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Open Positions -->
+    <section class="section bg-soft-gray" id="open-positions">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Join Our Team</p>
+                <h2 class="section__title">Open <span class="text-gradient">Positions</span></h2>
+                <p class="section__description">Find your perfect role and start your journey with AGHA.</p>
+            </div>
+            
+            <div class="grid grid--2">
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: var(--space-3);">
+                        <div>
+                            <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Engineering</span>
+                            <h3 style="margin-bottom: var(--space-1);">Senior Software Engineer</h3>
+                        </div>
+                        <span style="padding: var(--space-1) var(--space-2); background: #10B981; color: white; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Full-time</span>
+                    </div>
+                    <p class="card__description mb-3">We're looking for experienced software engineers to join our team and build innovative solutions for communities.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3);">
+                        <span style="font-size: 0.875rem; color: #666;">Remote</span>
+                        <span style="font-size: 0.875rem; color: #666;">•</span>
+                        <span style="font-size: 0.875rem; color: #666;">5+ years experience</span>
+                    </div>
+                    <a href="contact.html" class="btn btn--primary" style="width: 100%;">Apply Now</a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: var(--space-3);">
+                        <div>
+                            <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Design</span>
+                            <h3 style="margin-bottom: var(--space-1);">UI/UX Designer</h3>
+                        </div>
+                        <span style="padding: var(--space-1) var(--space-2); background: #10B981; color: white; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Full-time</span>
+                    </div>
+                    <p class="card__description mb-3">Join our design team to create beautiful, intuitive experiences for our products and services.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3);">
+                        <span style="font-size: 0.875rem; color: #666;">Hybrid</span>
+                        <span style="font-size: 0.875rem; color: #666;">•</span>
+                        <span style="font-size: 0.875rem; color: #666;">3+ years experience</span>
+                    </div>
+                    <a href="contact.html" class="btn btn--primary" style="width: 100%;">Apply Now</a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: var(--space-3);">
+                        <div>
+                            <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Engineering</span>
+                            <h3 style="margin-bottom: var(--space-1);">Mobile Developer (iOS/Android)</h3>
+                        </div>
+                        <span style="padding: var(--space-1) var(--space-2); background: #10B981; color: white; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Full-time</span>
+                    </div>
+                    <p class="card__description mb-3">Build mobile applications that reach millions of users and transform how communities interact with technology.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3);">
+                        <span style="font-size: 0.875rem; color: #666;">Remote</span>
+                        <span style="font-size: 0.875rem; color: #666;">•</span>
+                        <span style="font-size: 0.875rem; color: #666;">3+ years experience</span>
+                    </div>
+                    <a href="contact.html" class="btn btn--primary" style="width: 100%;">Apply Now</a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: var(--space-3);">
+                        <div>
+                            <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Product</span>
+                            <h3 style="margin-bottom: var(--space-1);">Product Manager</h3>
+                        </div>
+                        <span style="padding: var(--space-1) var(--space-2); background: #10B981; color: white; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Full-time</span>
+                    </div>
+                    <p class="card__description mb-3">Lead product strategy and work with cross-functional teams to deliver impactful solutions.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3);">
+                        <span style="font-size: 0.875rem; color: #666;">Hybrid</span>
+                        <span style="font-size: 0.875rem; color: #666;">•</span>
+                        <span style="font-size: 0.875rem; color: #666;">5+ years experience</span>
+                    </div>
+                    <a href="contact.html" class="btn btn--primary" style="width: 100%;">Apply Now</a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: var(--space-3);">
+                        <div>
+                            <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Engineering</span>
+                            <h3 style="margin-bottom: var(--space-1);">Junior Software Engineer</h3>
+                        </div>
+                        <span style="padding: var(--space-1) var(--space-2); background: #10B981; color: white; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Full-time</span>
+                    </div>
+                    <p class="card__description mb-3">Start your career in technology with mentorship and hands-on experience on real projects.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3);">
+                        <span style="font-size: 0.875rem; color: #666;">On-site</span>
+                        <span style="font-size: 0.875rem; color: #666;">•</span>
+                        <span style="font-size: 0.875rem; color: #666;">0-2 years experience</span>
+                    </div>
+                    <a href="contact.html" class="btn btn--primary" style="width: 100%;">Apply Now</a>
+                </div>
+                
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: var(--space-3);">
+                        <div>
+                            <span style="display: inline-block; padding: var(--space-1) var(--space-2); background: var(--bg-tertiary); border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600; color: var(--color-primary-blue); margin-bottom: var(--space-2);">Operations</span>
+                            <h3 style="margin-bottom: var(--space-1);">Operations Manager</h3>
+                        </div>
+                        <span style="padding: var(--space-1) var(--space-2); background: #10B981; color: white; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Full-time</span>
+                    </div>
+                    <p class="card__description mb-3">Streamline operations and help scale our organization as we grow and expand our impact.</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3);">
+                        <span style="font-size: 0.875rem; color: #666;">Hybrid</span>
+                        <span style="font-size: 0.875rem; color: #666;">•</span>
+                        <span style="font-size: 0.875rem; color: #666;">4+ years experience</span>
+                    </div>
+                    <a href="contact.html" class="btn btn--primary" style="width: 100%;">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Benefits -->
+    <section class="section" id="benefits">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Benefits</p>
+                <h2 class="section__title">We Take Care of <span class="text-gradient">Our Team</span></h2>
+                <p class="section__description">Comprehensive benefits to support your personal and professional growth.</p>
+            </div>
+            
+            <div class="grid grid--4">
+                <div class="text-center reveal">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Competitive Salary</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Market-competitive compensation</p>
+                </div>
+                
+                <div class="text-center reveal">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Health Insurance</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Comprehensive medical coverage</p>
+                </div>
+                
+                <div class="text-center reveal">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Flexible Hours</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Work-life balance priority</p>
+                </div>
+                
+                <div class="text-center reveal">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Learning Budget</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Annual learning allowance</p>
+                </div>
+                
+                <div class="text-center reveal">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"/>
+                            <line x1="12" y1="1" x2="12" y2="3"/>
+                            <line x1="12" y1="21" x2="12" y2="23"/>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                            <line x1="1" y1="12" x2="3" y2="12"/>
+                            <line x1="21" y1="12" x2="23" y2="12"/>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Remote Work</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Work from anywhere options</p>
+                </div>
+                
+                <div class="text-center reveal">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 20h9"/>
+                            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Paid Time Off</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Generous vacation policy</p>
+                </div>
+                
+                <div class="text-center reveal">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Parental Leave</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Support for new parents</p>
+                </div>
+                
+                <div class="text-center reveal">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                    </div>
+                    <h4 style="margin-bottom: var(--space-1);">Performance Bonus</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Annual performance rewards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Hiring Process -->
+    <section class="section bg-soft-gray" id="process">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Hiring Process</p>
+                <h2 class="section__title">Your Journey to <span class="text-gradient">AGHA</span></h2>
+                <p class="section__description">A transparent and efficient hiring process designed to find the best fit.</p>
+            </div>
+            
+            <div class="grid grid--4">
+                <div class="text-center reveal">
+                    <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--gradient-primary); color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; margin: 0 auto var(--space-3);">1</div>
+                    <h4 style="margin-bottom: var(--space-2);">Apply</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Submit your application and resume through our portal</p>
+                </div>
+                
+                <div class="text-center reveal">
+                    <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--gradient-primary); color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; margin: 0 auto var(--space-3);">2</div>
+                    <h4 style="margin-bottom: var(--space-2);">Screening</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Initial review and screening call with our team</p>
+                </div>
+                
+                <div class="text-center reveal">
+                    <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--gradient-primary); color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; margin: 0 auto var(--space-3);">3</div>
+                    <h4 style="margin-bottom: var(--space-2);">Interviews</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Technical and cultural fit interviews with the team</p>
+                </div>
+                
+                <div class="text-center reveal">
+                    <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--gradient-primary); color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 800; margin: 0 auto var(--space-3);">4</div>
+                    <h4 style="margin-bottom: var(--space-2);">Offer</h4>
+                    <p style="font-size: 0.875rem; color: #666;">Welcome to the team! Onboarding begins</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Internships -->
+    <section class="section" id="internships">
+        <div class="container container--content">
+            <div class="grid grid--2 flex--center">
+                <div class="reveal">
+                    <p class="section__subtitle">Internships</p>
+                    <h2 class="section__title">Start Your <span class="text-gradient">Career</span> Early</h2>
+                    <p class="section__description mb-4">Our internship program offers students and recent graduates hands-on experience working on real projects that impact communities.</p>
+                    <p class="section__description mb-4">You'll work alongside experienced professionals, gain valuable skills, and build a network that lasts a lifetime. Many of our interns become full-time team members.</p>
+                    
+                    <div class="mb-4">
+                        <h4 style="margin-bottom: var(--space-2);">Program Benefits:</h4>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                Real project experience
+                            </li>
+                            <li style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                Mentorship from seniors
+                            </li>
+                            <li style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                Stipend provided
+                            </li>
+                            <li style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                Full-time opportunity
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <a href="contact.html" class="btn btn--primary btn-animated ripple">
+                        Apply for Internship
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="reveal">
+                    <div class="card hover-lift" style="background: var(--gradient-primary); color: white;">
+                        <div style="padding: var(--space-6);">
+                            <h3 style="color: white; margin-bottom: var(--space-3);">Internship Programs</h3>
+                            <div style="display: flex; flex-direction: column; gap: var(--space-3);">
+                                <div style="background: rgba(255,255,255,0.1); padding: var(--space-3); border-radius: var(--radius-md);">
+                                    <h4 style="color: white; margin-bottom: var(--space-1);">Software Engineering Internship</h4>
+                                    <p style="color: rgba(255,255,255,0.9); font-size: 0.875rem;">3-6 months • Remote/On-site</p>
+                                </div>
+                                <div style="background: rgba(255,255,255,0.1); padding: var(--space-3); border-radius: var(--radius-md);">
+                                    <h4 style="color: white; margin-bottom: var(--space-1);">Design Internship</h4>
+                                    <p style="color: rgba(255,255,255,0.9); font-size: 0.875rem;">3-6 months • Hybrid</p>
+                                </div>
+                                <div style="background: rgba(255,255,255,0.1); padding: var(--space-3); border-radius: var(--radius-md);">
+                                    <h4 style="color: white; margin-bottom: var(--space-1);">Product Management Internship</h4>
+                                    <p style="color: rgba(255,255,255,0.9); font-size: 0.875rem;">3-6 months • Hybrid</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="section bg-soft-gray" id="cta">
+        <div class="container container--content">
+            <div class="text-center reveal">
+                <h2 class="section__title mb-4">Ready to Join Our <span class="text-gradient">Team</span>?</h2>
+                <p class="section__description mb-6" style="max-width: 600px; margin: 0 auto var(--space-6);">Take the first step towards an exciting career. Apply now or reach out to learn more about opportunities at AGHA.</p>
+                <div class="flex flex--center flex--wrap gap-4">
+                    <a href="contact.html" class="btn btn--primary btn--large btn-animated ripple">
+                        Apply Now
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                    <a href="contact.html" class="btn btn--secondary btn--large">
+                        Send Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container container--content">
+            <div class="footer__container">
+                <div class="footer__brand">
+                    <img src="assets/images/logo.png" alt="AGHA Logo" class="footer__logo">
+                    <p class="footer__description">Building digital solutions that transform communities and improve lives through innovation and technology.</p>
+                    <div class="footer__social">
+                        <a href="https://www.facebook.com/share/18WvGTKpFJ/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="https://x.com/agha237?s=11" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/civil-master-bb8795369?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        <a href="https://youtube.com/@civilmaster-r2i?si=H4EfSRiA9gNxaCHY" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.25 9.75 7.48 9.75 15.02" fill="white"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@agha.teq?_r=1&_t=ZN-97qCCKgM7y2" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="TikTok">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer__nav-title">Company</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="about.html" class="footer__nav-link">About Us</a></li>
+                        <li class="footer__nav-item"><a href="careers.html" class="footer__nav-link">Careers</a></li>
+                        <li class="footer__nav-item"><a href="newsroom.html" class="footer__nav-link">Newsroom</a></li>
+                        <li class="footer__nav-item"><a href="contact.html" class="footer__nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer__nav-title">Products</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">Civil Master</a></li>
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">TalkTrade</a></li>
+                        <li class="footer__nav-item"><a href="products.html" class="footer__nav-link">Future Products</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer__nav-title">Services</h4>
+                    <ul class="footer__nav">
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Software Development</a></li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Mobile Apps</a></li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">Web Development</a></li>
+                        <li class="footer__nav-item"><a href="services.html" class="footer__nav-link">UI/UX Design</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2026 AGHA. All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

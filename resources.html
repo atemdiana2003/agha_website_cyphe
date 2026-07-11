@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Access AGHA's comprehensive resources including documentation, user manuals, FAQs, tutorials, video guides, help center, downloads, technical guides, and API documentation.">
+    <meta name="keywords"
+        content="AGHA resources, documentation, user manuals, FAQs, tutorials, video guides, help center, downloads, technical guides, API documentation">
+    <meta name="author" content="AGHA">
+    <meta name="theme-color" content="#2F80FF">
+
+    <title>Resources - AGHA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/themes.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">AGHA</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar__container">
+            <a href="index.html" class="navbar__logo" aria-label="AGHA Home">
+                <img src="assets/images/logo.png" alt="AGHA Logo" class="navbar__logo-img">
+            </a>
+
+            <ul class="navbar__menu">
+                <li><a href="index.html" class="navbar__link">Home</a></li>
+                <li><a href="about.html" class="navbar__link">About</a></li>
+                <li><a href="products.html" class="navbar__link">Products</a></li>
+                <li><a href="services.html" class="navbar__link">Services</a></li>
+                <li><a href="impact.html" class="navbar__link">Impact</a></li>
+                <li><a href="careers.html" class="navbar__link">Careers</a></li>
+                <li><a href="newsroom.html" class="navbar__link">Newsroom</a></li>
+                <li><a href="contact.html" class="navbar__link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle dark mode">
+                        <span class="theme-toggle__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                            </svg>
+                        </span>
+                    </button>
+                </li>
+            </ul>
+
+            <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="navbar__overlay"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section section--hero" id="hero">
+        <div class="hero__background">
+            <div class="hero__blob hero__blob--1"></div>
+            <div class="hero__blob hero__blob--2"></div>
+            <div class="hero__blob hero__blob--3"></div>
+        </div>
+
+        <div class="container container--content">
+            <div class="grid grid--2 flex--center">
+                <div class="hero__content text-center">
+                    <h1 class="reveal">
+                        Resource <span class="text-gradient">Center</span>
+                    </h1>
+                    <p class="section__description reveal" style="max-width: 700px; margin: 0 auto var(--space-6);">
+                        Access comprehensive documentation, guides, tutorials, and support resources to maximize your AGHA
+                        experience.
+                    </p>
+                    <div class="flex flex--wrap gap-4 justify-center reveal">
+                        <a href="#documentation" class="btn btn--primary btn--large btn-animated ripple">
+                            View Documentation
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                                <polyline points="12 5 19 12 12 19" />
+                            </svg>
+                        </a>
+                        <a href="#help-center" class="btn btn--secondary btn--large">
+                            Get Help
+                        </a>
+                    </div>
+                </div>
+                <div class="hero__symbol reveal">
+                    <img src="symbol.png" alt="AGHA Symbol" class="hero__logo-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Access -->
+    <section class="section" id="quick-access">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Quick Access</p>
+                <h2 class="section__title">Find What You <span class="text-gradient">Need</span></h2>
+                <p class="section__description">Quick links to our most popular resources and support materials.</p>
+            </div>
+
+            <div class="grid grid--4 gap-6">
+                <a href="#documentation" class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="16" y1="13" x2="8" y2="13" />
+                            <line x1="16" y1="17" x2="8" y2="17" />
+                            <polyline points="10 9 9 9 8 9" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Documentation</h3>
+                    <p class="card__description">Comprehensive guides and technical documentation for all AGHA products.</p>
+                    <span class="card__link">
+                        Explore Docs
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </span>
+                </a>
+
+                <a href="#user-manuals" class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">User Manuals</h3>
+                    <p class="card__description">Step-by-step user manuals for getting started with our products.</p>
+                    <span class="card__link">
+                        View Manuals
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </span>
+                </a>
+
+                <a href="#faqs" class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                            <line x1="12" y1="17" x2="12.01" y2="17" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">FAQs</h3>
+                    <p class="card__description">Frequently asked questions and quick answers to common queries.</p>
+                    <span class="card__link">
+                        View FAQs
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </span>
+                </a>
+
+                <a href="#tutorials" class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="5 3 19 12 5 21 5 3" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Video Tutorials</h3>
+                    <p class="card__description">Watch video tutorials and walkthroughs for visual learning.</p>
+                    <span class="card__link">
+                        Watch Videos
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentation Section -->
+    <section class="section bg-soft-gray" id="documentation">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Documentation</p>
+                <h2 class="section__title">Product <span class="text-gradient">Documentation</span></h2>
+                <p class="section__description">Comprehensive technical documentation for all AGHA products and services.</p>
+            </div>
+
+            <div class="grid grid--3 gap-6">
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Civil Master Documentation</h3>
+                    <p class="card__description">Complete documentation for Civil Master including setup, configuration, and advanced features.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: var(--space-3);">
+                        <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Installation Guide
+                        </li>
+                        <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            User Guide
+                        </li>
+                        <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            API Reference
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn--primary" style="margin-top: var(--space-3);">View Docs</a>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <line x1="2" y1="12" x2="22" y2="12" />
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">TalkTrade Documentation</h3>
+                    <p class="card__description">Technical documentation for TalkTrade platform including trading features and integrations.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: var(--space-3);">
+                        <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Getting Started
+                        </li>
+                        <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Trading Guide
+                        </li>
+                        <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Integration Docs
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn--primary" style="margin-top: var(--space-3);">View Docs</a>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Platform Documentation</h3>
+                    <p class="card__description">General platform documentation covering infrastructure, security, and best practices.</p>
+                    <ul style="list-style: none; padding: 0; margin-top: var(--space-3);">
+                        <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Architecture
+                        </li>
+                        <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Security Guide
+                        </li>
+                        <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Best Practices
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn--primary" style="margin-top: var(--space-3);">View Docs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Manuals Section -->
+    <section class="section" id="user-manuals">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">User Manuals</p>
+                <h2 class="section__title">Step-by-Step <span class="text-gradient">Guides</span></h2>
+                <p class="section__description">Detailed user manuals to help you master AGHA products.</p>
+            </div>
+
+            <div class="grid grid--2 gap-6">
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; gap: var(--space-4); align-items: start;">
+                        <div class="card__icon" style="margin-bottom: 0;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                            </svg>
+                        </div>
+                        <div style="flex: 1;">
+                            <h3 class="card__title">Civil Master User Manual</h3>
+                            <p class="card__description">Complete user guide covering all features of Civil Master from basic setup to advanced operations.</p>
+                            <div style="margin-top: var(--space-3);">
+                                <a href="#" class="btn btn--primary btn--small">Download PDF</a>
+                                <a href="#" class="btn btn--secondary btn--small" style="margin-left: var(--space-2);">Read Online</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; gap: var(--space-4); align-items: start;">
+                        <div class="card__icon" style="margin-bottom: 0;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <line x1="2" y1="12" x2="22" y2="12" />
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                            </svg>
+                        </div>
+                        <div style="flex: 1;">
+                            <h3 class="card__title">TalkTrade User Manual</h3>
+                            <p class="card__description">Comprehensive guide to using TalkTrade for trading, market analysis, and portfolio management.</p>
+                            <div style="margin-top: var(--space-3);">
+                                <a href="#" class="btn btn--primary btn--small">Download PDF</a>
+                                <a href="#" class="btn btn--secondary btn--small" style="margin-left: var(--space-2);">Read Online</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; gap: var(--space-4); align-items: start;">
+                        <div class="card__icon" style="margin-bottom: 0;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </div>
+                        <div style="flex: 1;">
+                            <h3 class="card__title">Marketplace User Manual</h3>
+                            <p class="card__description">Guide to navigating and using the AGHA Marketplace for business solutions.</p>
+                            <div style="margin-top: var(--space-3);">
+                                <a href="#" class="btn btn--primary btn--small">Download PDF</a>
+                                <a href="#" class="btn btn--secondary btn--small" style="margin-left: var(--space-2);">Read Online</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; gap: var(--space-4); align-items: start;">
+                        <div class="card__icon" style="margin-bottom: 0;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                                <line x1="3" y1="9" x2="21" y2="9" />
+                                <line x1="9" y1="21" x2="9" y2="9" />
+                            </svg>
+                        </div>
+                        <div style="flex: 1;">
+                            <h3 class="card__title">Admin Dashboard Manual</h3>
+                            <p class="card__description">Administrative guide for managing AGHA platforms and user accounts.</p>
+                            <div style="margin-top: var(--space-3);">
+                                <a href="#" class="btn btn--primary btn--small">Download PDF</a>
+                                <a href="#" class="btn btn--secondary btn--small" style="margin-left: var(--space-2);">Read Online</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="section bg-soft-gray" id="faqs">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">FAQs</p>
+                <h2 class="section__title">Frequently Asked <span class="text-gradient">Questions</span></h2>
+                <p class="section__description">Quick answers to common questions about AGHA products and services.</p>
+            </div>
+
+            <div class="reveal">
+                <div class="accordion">
+                    <div class="accordion__item">
+                        <button class="accordion__header" aria-expanded="false">
+                            <span>What is Civil Master and how does it work?</span>
+                            <svg class="accordion__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                        <div class="accordion__content">
+                            <p>Civil Master is a comprehensive civil management platform designed to streamline community operations. It provides tools for permit management, service requests, community notifications, resource allocation, and analytics. The platform integrates various civic services into a unified system for efficient administration.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <button class="accordion__header" aria-expanded="false">
+                            <span>How do I get started with TalkTrade?</span>
+                            <svg class="accordion__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                        <div class="accordion__content">
+                            <p>To get started with TalkTrade, simply create an account on our platform, complete the verification process, and you'll have access to our trading features. We provide comprehensive tutorials and documentation to guide you through the setup process.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <button class="accordion__header" aria-expanded="false">
+                            <span>What support options are available?</span>
+                            <svg class="accordion__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                        <div class="accordion__content">
+                            <p>We offer multiple support options including 24/7 email support, live chat during business hours, phone support for premium users, and an extensive knowledge base. You can also reach out through our contact form or visit our help center.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <button class="accordion__header" aria-expanded="false">
+                            <span>How do I integrate AGHA products with my existing systems?</span>
+                            <svg class="accordion__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                        <div class="accordion__content">
+                            <p>AGHA products offer robust API integration capabilities. Our documentation includes detailed API references, integration guides, and SDKs for popular programming languages. For enterprise integrations, our technical team can provide custom integration support.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <button class="accordion__header" aria-expanded="false">
+                            <span>What are the system requirements for AGHA products?</span>
+                            <svg class="accordion__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                        <div class="accordion__content">
+                            <p>AGHA products are cloud-based and require minimal system requirements. A modern web browser (Chrome, Firefox, Safari, or Edge) and stable internet connection are sufficient. For mobile apps, iOS 12+ or Android 8+ are recommended. Detailed requirements are available in our documentation.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion__item">
+                        <button class="accordion__header" aria-expanded="false">
+                            <span>How can I request custom features or report bugs?</span>
+                            <svg class="accordion__icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                        <div class="accordion__content">
+                            <p>You can request custom features or report bugs through our support portal, by emailing our support team, or by using the feedback form within our products. We actively review all requests and prioritize them based on user feedback and business impact.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Tutorials Section -->
+    <section class="section" id="tutorials">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Video Tutorials</p>
+                <h2 class="section__title">Learn by <span class="text-gradient">Watching</span></h2>
+                <p class="section__description">Video tutorials and walkthroughs for visual learners.</p>
+            </div>
+
+            <div class="grid grid--3 gap-6">
+                <div class="card hover-lift reveal">
+                    <div style="position: relative; padding-top: 56.25%; margin-bottom: var(--space-3); background: var(--gradient-primary); border-radius: var(--radius-md);">
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card__title">Getting Started with Civil Master</h3>
+                    <p class="card__description">Learn the basics of Civil Master in this comprehensive introduction video.</p>
+                    <a href="#" class="btn btn--primary btn--small">Watch Now</a>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="position: relative; padding-top: 56.25%; margin-bottom: var(--space-3); background: var(--gradient-primary); border-radius: var(--radius-md);">
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card__title">TalkTrade Trading Guide</h3>
+                    <p class="card__description">Master trading features and market analysis with TalkTrade.</p>
+                    <a href="#" class="btn btn--primary btn--small">Watch Now</a>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="position: relative; padding-top: 56.25%; margin-bottom: var(--space-3); background: var(--gradient-primary); border-radius: var(--radius-md);">
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2">
+                                <polygon points="5 3 19 12 5 21 5 3" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card__title">Advanced Analytics Tutorial</h3>
+                    <p class="card__description">Learn to use advanced analytics features for data-driven decisions.</p>
+                    <a href="#" class="btn btn--primary btn--small">Watch Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Help Center Section -->
+    <section class="section bg-soft-gray" id="help-center">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Help Center</p>
+                <h2 class="section__title">Get <span class="text-gradient">Support</span></h2>
+                <p class="section__description">Multiple ways to get help when you need it.</p>
+            </div>
+
+            <div class="grid grid--3 gap-6">
+                <div class="card hover-lift reveal" style="text-align: center;">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Live Chat</h3>
+                    <p class="card__description">Chat with our support team in real-time during business hours.</p>
+                    <a href="contact.html" class="btn btn--primary">Start Chat</a>
+                </div>
+
+                <div class="card hover-lift reveal" style="text-align: center;">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Email Support</h3>
+                    <p class="card__description">Send us an email and we'll respond within 24 hours.</p>
+                    <a href="mailto:support@agha.com" class="btn btn--primary">Email Us</a>
+                </div>
+
+                <div class="card hover-lift reveal" style="text-align: center;">
+                    <div class="card__icon" style="margin: 0 auto var(--space-3);">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Phone Support</h3>
+                    <p class="card__description">Premium users can access phone support for urgent issues.</p>
+                    <a href="tel:+1234567890" class="btn btn--primary">Call Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Downloads Section -->
+    <section class="section" id="downloads">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Downloads</p>
+                <h2 class="section__title">Download <span class="text-gradient">Resources</span></h2>
+                <p class="section__description">Download software, templates, and other resources.</p>
+            </div>
+
+            <div class="grid grid--2 gap-6">
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3);">
+                        <h3 class="card__title">Mobile Apps</h3>
+                        <span style="background: var(--gradient-primary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Latest</span>
+                    </div>
+                    <p class="card__description">Download our mobile applications for iOS and Android devices.</p>
+                    <div style="display: flex; gap: var(--space-2); margin-top: var(--space-3);">
+                        <a href="contact.html?subject=Download: iOS App" class="btn btn--primary btn--small">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17.5 19c0-1.7-1.3-3-3-3h-11c-1.7 0-3 1.3-3 3v1h17v-1z" />
+                                <path d="M12 16c3.3 0 6-2.7 6-6s-2.7-6-6-6-6 2.7-6 6 2.7 6 6 6z" />
+                            </svg>
+                            iOS
+                        </a>
+                        <a href="contact.html?subject=Download: Android App" class="btn btn--secondary btn--small">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17.5 19c0-1.7-1.3-3-3-3h-11c-1.7 0-3 1.3-3 3v1h17v-1z" />
+                                <path d="M12 16c3.3 0 6-2.7 6-6s-2.7-6-6-6-6 2.7-6 6 2.7 6 6 6z" />
+                            </svg>
+                            Android
+                        </a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3);">
+                        <h3 class="card__title">Desktop Applications</h3>
+                        <span style="background: var(--gradient-primary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">v2.5</span>
+                    </div>
+                    <p class="card__description">Download desktop versions for Windows, Mac, and Linux.</p>
+                    <div style="display: flex; gap: var(--space-2); margin-top: var(--space-3);">
+                        <a href="contact.html?subject=Download: Windows App" class="btn btn--primary btn--small">Windows</a>
+                        <a href="contact.html?subject=Download: Mac App" class="btn btn--secondary btn--small">Mac</a>
+                        <a href="contact.html?subject=Download: Linux App" class="btn btn--secondary btn--small">Linux</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3);">
+                        <h3 class="card__title">Templates & Assets</h3>
+                        <span style="background: var(--gradient-primary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Free</span>
+                    </div>
+                    <p class="card__description">Download templates, themes, and design assets for customization.</p>
+                    <div style="display: flex; gap: var(--space-2); margin-top: var(--space-3);">
+                        <a href="contact.html?subject=Request: Design Assets" class="btn btn--primary btn--small">Browse All</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-3);">
+                        <h3 class="card__title">SDKs & Tools</h3>
+                        <span style="background: var(--gradient-primary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Dev</span>
+                    </div>
+                    <p class="card__description">Download software development kits and developer tools.</p>
+                    <div style="display: flex; gap: var(--space-2); margin-top: var(--space-3);">
+                        <a href="#" class="btn btn--primary btn--small">View SDKs</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Guides Section -->
+    <section class="section bg-soft-gray" id="technical-guides">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Technical Guides</p>
+                <h2 class="section__title">Developer <span class="text-gradient">Resources</span></h2>
+                <p class="section__description">In-depth technical guides for developers and IT professionals.</p>
+            </div>
+
+            <div class="grid grid--3 gap-6">
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">API Integration Guide</h3>
+                    <p class="card__description">Complete guide to integrating AGHA APIs into your applications.</p>
+                    <a href="#" class="card__link">
+                        Read Guide
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Security Best Practices</h3>
+                    <p class="card__description">Security guidelines and best practices for AGHA platform integration.</p>
+                    <a href="#" class="card__link">
+                        Read Guide
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                            <line x1="12" y1="22.08" x2="12" y2="12" />
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Architecture Overview</h3>
+                    <p class="card__description">Technical architecture documentation and system design patterns.</p>
+                    <a href="#" class="card__link">
+                        Read Guide
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Documentation Section -->
+    <section class="section" id="api-documentation">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">API Documentation</p>
+                <h2 class="section__title">API <span class="text-gradient">Reference</span></h2>
+                <p class="section__description">Complete API documentation for developers building on AGHA platforms.</p>
+            </div>
+
+            <div class="card hover-lift reveal">
+                <div style="margin-bottom: var(--space-4);">
+                    <h3 style="margin-bottom: var(--space-2);">Available APIs</h3>
+                    <p style="color: #666;">Access our comprehensive REST APIs for seamless integration with your applications.</p>
+                </div>
+
+                <div class="grid grid--2 gap-4">
+                    <div style="padding: var(--space-3); background: var(--color-soft-gray); border-radius: var(--radius-sm);">
+                        <h4 style="margin-bottom: var(--space-1);">Civil Master API</h4>
+                        <p style="font-size: 0.875rem; color: #666; margin-bottom: var(--space-2);">Manage civil operations, permits, and services.</p>
+                        <a href="#" style="color: var(--color-primary-blue); font-weight: 600; font-size: 0.875rem;">View Documentation →</a>
+                    </div>
+
+                    <div style="padding: var(--space-3); background: var(--color-soft-gray); border-radius: var(--radius-sm);">
+                        <h4 style="margin-bottom: var(--space-1);">TalkTrade API</h4>
+                        <p style="font-size: 0.875rem; color: #666; margin-bottom: var(--space-2);">Trading operations, market data, and analytics.</p>
+                        <a href="#" style="color: var(--color-primary-blue); font-weight: 600; font-size: 0.875rem;">View Documentation →</a>
+                    </div>
+
+                    <div style="padding: var(--space-3); background: var(--color-soft-gray); border-radius: var(--radius-sm);">
+                        <h4 style="margin-bottom: var(--space-1);">Marketplace API</h4>
+                        <p style="font-size: 0.875rem; color: #666; margin-bottom: var(--space-2);">Product listings, orders, and customer management.</p>
+                        <a href="#" style="color: var(--color-primary-blue); font-weight: 600; font-size: 0.875rem;">View Documentation →</a>
+                    </div>
+
+                    <div style="padding: var(--space-3); background: var(--color-soft-gray); border-radius: var(--radius-sm);">
+                        <h4 style="margin-bottom: var(--space-1);">User Management API</h4>
+                        <p style="font-size: 0.875rem; color: #666; margin-bottom: var(--space-2);">Authentication, user profiles, and permissions.</p>
+                        <a href="#" style="color: var(--color-primary-blue); font-weight: 600; font-size: 0.875rem;">View Documentation →</a>
+                    </div>
+                </div>
+
+                <div style="margin-top: var(--space-4); text-align: center;">
+                    <a href="#" class="btn btn--primary btn--large">
+                        Access API Portal
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container container--content">
+            <div class="footer__container">
+                <div class="footer__brand">
+                    <a href="index.html"><img src="assets/images/logo.png" alt="AGHA Logo" class="footer__logo"></a>
+                    <p style="margin-top: var(--space-3); color: #666;">Transforming communities through innovative digital solutions.</p>
+                    <div class="footer__social" style="margin-top: var(--space-4);">
+                        <a href="#" class="footer__social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__links">
+                    <h4 style="margin-bottom: var(--space-3);">Company</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: var(--space-2);"><a href="about.html" style="color: #666; text-decoration: none;">About Us</a></li>
+                        <li style="margin-bottom: var(--space-2);"><a href="careers.html" style="color: #666; text-decoration: none;">Careers</a></li>
+                        <li style="margin-bottom: var(--space-2);"><a href="newsroom.html" style="color: #666; text-decoration: none;">Newsroom</a></li>
+                        <li style="margin-bottom: var(--space-2);"><a href="contact.html" style="color: #666; text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4 style="margin-bottom: var(--space-3);">Products</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: var(--space-2);"><a href="products.html" style="color: #666; text-decoration: none;">Civil Master</a></li>
+                        <li style="margin-bottom: var(--space-2);"><a href="products.html" style="color: #666; text-decoration: none;">TalkTrade</a></li>
+                        <li style="margin-bottom: var(--space-2);"><a href="marketplace.html" style="color: #666; text-decoration: none;">Marketplace</a></li>
+                        <li style="margin-bottom: var(--space-2);"><a href="services.html" style="color: #666; text-decoration: none;">Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4 style="margin-bottom: var(--space-3);">Resources</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: var(--space-2);"><a href="resources.html" style="color: #666; text-decoration: none;">Documentation</a></li>
+                        <li style="margin-bottom: var(--space-2);"><a href="resources.html" style="color: #666; text-decoration: none;">API Reference</a></li>
+                        <li style="margin-bottom: var(--space-2);"><a href="resources.html" style="color: #666; text-decoration: none;">Tutorials</a></li>
+                        <li style="margin-bottom: var(--space-2);"><a href="resources.html" style="color: #666; text-decoration: none;">Help Center</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 AGHA. All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
