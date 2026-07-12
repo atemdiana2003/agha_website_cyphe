@@ -74,11 +74,21 @@
     justify-content: center;
 }
 
+.hero__content {
+    margin-left: 15%;
+    min-height: auto;
+    padding: var(--space-8) 0;
+    margin-top: var(--space-8);
+    overflow: visible;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
 .hero__logo-img {
     width: 100%;
     height: auto;
     max-width: 450px;
-    background: transparent;
+    background: white;
     filter: drop-shadow(0 20px 40px rgba(47, 128, 255, 0.2));
     animation: subtleFloat 8s ease-in-out infinite;
 }
@@ -115,7 +125,8 @@ body {
     font-family: var(--font-primary);
     line-height: 1.6;
     color: var(--color-deep-navy);
-    background-color: var(--color-white);
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+    background-attachment: fixed;
     overflow-x: hidden;
 }
 
@@ -131,6 +142,9 @@ h1, h2, h3, h4, h5, h6 {
 
 h1 {
     font-size: clamp(2.5rem, 5vw, 4.5rem);
+    overflow: visible;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 h2 {
@@ -238,14 +252,30 @@ a:hover {
 
 .section {
     padding: var(--space-10) 0;
+    background: white;
 }
 
 .section--hero {
-    padding: var(--space-16) 0;
+    padding: var(--space-30) 0;
+    padding-top: calc(var(--space-38) + 120px);
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+    min-height: auto;
 }
 
 .section--compact {
-    padding: var(--space-6) 0;
+    padding: var(--space-9) 0;
+}
+
+/* Line 252-256: Default desktop styles
+Line 965-970: Extra small devices (≤576px)
+Line 1091-1102: Mobile devices (≤576px)
+Line 1303-1315: Extra small devices without symbol
+Line 1130-1133: Small devices (576px-768px)
+Line 1155-1158: Medium devices (768px-992px)
+Line 1192-1195: Large devices (992px-1200px) */
+
+.bg-soft-gray {
+    background: var(--color-soft-gray);
 }
 
 .section__header {
@@ -272,6 +302,9 @@ a:hover {
 .section__description {
     font-size: 1.125rem;
     color: var(--text-secondary);
+    overflow: visible;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 /* ============================================
@@ -414,10 +447,10 @@ a:hover {
 }
 
 .navbar__logo-img {
-    height: 40px;
+    height: 60px;
     width: auto;
     object-fit: contain;
-    max-width: 150px;
+    max-width: 200px;
 }
 
 .navbar__menu {
@@ -516,23 +549,23 @@ a:hover {
     padding: var(--space-10) 0 var(--space-5);
 }
 
-.footer__container,
-.footer__content {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: var(--space-6);
+.footer__container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-10);
     margin-bottom: var(--space-8);
 }
 
 .footer__brand {
-    grid-column: span 1;
+    flex: 0 0 auto;
+    max-width: 350px;
 }
 
 .footer__logo {
-    height: 50px;
+    height: 70px;
     width: auto;
     object-fit: contain;
-    max-width: 200px;
+    max-width: 250px;
     margin-bottom: var(--space-3);
 }
 
@@ -544,18 +577,22 @@ a:hover {
 .footer__social {
     display: flex;
     gap: var(--space-3);
+    flex-wrap: wrap;
 }
 
 .footer__links {
-    grid-column: span 3;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
     gap: var(--space-6);
+    margin-left: auto;
 }
 
 .footer__column {
     display: flex;
     flex-direction: column;
+    flex: 1;
+    min-width: 200px;
 }
 
 .footer__column h4 {
@@ -642,6 +679,7 @@ a:hover {
     justify-content: center;
     color: var(--color-white);
     transition: all var(--transition-base);
+    flex-shrink: 0;
 }
 
 .footer__social-link:hover {
@@ -654,8 +692,8 @@ a:hover {
    ============================================ */
 
 .form {
-    max-width: 500px;
-    margin: 0 auto;
+    max-width: 100%;
+    margin: 0;
 }
 
 .form__group {
@@ -893,6 +931,14 @@ a:hover {
     transition: max-height var(--transition-base);
 }
 
+.accordion__item--open .accordion__content {
+    max-height: 500px;
+}
+
+.accordion__item--open .accordion__header svg {
+    transform: rotate(180deg);
+}
+
 .accordion__content p {
     padding: 0 var(--space-4) var(--space-4);
     color: #666;
@@ -923,6 +969,10 @@ a:hover {
         font-size: 13px;
     }
 
+    body {
+        background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+    }
+
     .container {
         padding: 0 var(--space-3);
     }
@@ -945,7 +995,9 @@ a:hover {
 
     /* Hero Section */
     .section--hero {
-        padding: var(--space-12) 0;
+        padding: var(--space-32) 0;
+        padding-top: calc(var(--space-40) + 100px);
+        min-height: auto;
     }
 
     .section {
@@ -964,12 +1016,21 @@ a:hover {
 
     .hero__content {
         text-align: center;
+        margin-left: 0;
+        margin-top: var(--space-12);
+        min-height: auto;
+        padding: var(--space-8) 0;
+        overflow: visible;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
     }
 
     .hero__title,
     h1 {
-        font-size: 1.75rem;
-        line-height: 1.2;
+        font-size: 2.5rem;
+        line-height: 1.3;
+        margin-bottom: var(--space-8);
+        margin-top: var(--space-6);
     }
 
     .hero__subtitle {
@@ -978,14 +1039,15 @@ a:hover {
 
     .hero__description,
     .section__description {
-        font-size: 0.9375rem;
+        font-size: 1rem;
         max-width: 100%;
+        margin-bottom: var(--space-4);
     }
 
     /* Buttons */
     .btn {
-        padding: var(--space-2) var(--space-3);
-        font-size: 0.875rem;
+        padding: var(--space-3) var(--space-4);
+        font-size: 1rem;
     }
 
     .btn--large {
@@ -1011,6 +1073,11 @@ a:hover {
 
     .navbar__logo {
         font-size: 1.25rem;
+    }
+
+    .navbar__logo-img {
+        max-width: 160px;
+        height: auto;
     }
 
     .navbar__link {
@@ -1048,9 +1115,45 @@ a:hover {
         padding: var(--space-8) 0;
     }
 
-    .footer__grid {
-        grid-template-columns: 1fr;
+    .footer__container {
+        flex-direction: column;
         gap: var(--space-6);
+    }
+
+    .footer__brand {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .footer__links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: var(--space-4);
+        margin-left: 0;
+    }
+
+    .footer__column {
+        flex: 1;
+        min-width: 140px;
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        gap: var(--space-3);
+        align-items: flex-start;
+    }
+
+    /* Hero section on mobile - prevent cutting at top */
+    .section--hero {
+        padding-top: var(--space-40);
+        min-height: 90vh;
+    }
+
+    .hero__content {
+        margin-left: 0;
+        margin-top: var(--space-12);
+        min-height: 500px;
+        padding: var(--space-8) 0;
     }
 }
 
@@ -1078,6 +1181,44 @@ a:hover {
     .section__title {
         font-size: 1.75rem;
     }
+
+    .section--hero {
+        padding: var(--space-20) 0;
+        padding-top: var(--space-28);
+    }
+
+    /* Contact page responsive for small devices */
+    .grid.grid--2.flex--center {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+
+    .form__input,
+    .form__textarea {
+        font-size: 0.9375rem;
+        padding: var(--space-2) var(--space-3);
+    }
+
+    .card[style*="padding"] {
+        padding: var(--space-5) !important;
+    }
+
+    /* Civil Master section on small devices */
+    #civil-master .grid.grid--2.flex--center {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+
+    #civil-master .card img[src*="CivilMaster"] {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 200px;
+        object-fit: cover !important;
+    }
+
+    #civil-master .card div[style*="background: var(--color-soft-gray)"] {
+        padding: var(--space-4) !important;
+    }
 }
 
 /* Medium Devices (tablets, 768px and up) */
@@ -1100,7 +1241,111 @@ a:hover {
     }
 
     .section--hero {
-        padding: var(--space-14) 0;
+        padding: var(--space-24) 0;
+        padding-top: var(--space-30);
+    }
+
+    /* Contact page responsive for medium devices */
+    .grid.grid--2.flex--center {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-6);
+    }
+
+    /* Future innovations grid on medium tablets */
+    #future .grid.grid--3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Resources page responsive on medium tablets */
+    #quick-access .grid.grid--4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #documentation .grid.grid--3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #user-manuals .grid.grid--2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #tutorials .grid.grid--3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #help-center .grid.grid--3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #downloads .grid.grid--2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Footer responsive on medium tablets */
+    .footer__container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .footer__brand {
+        flex: 0 0 auto;
+        max-width: 300px;
+    }
+
+    .footer__links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-left: auto;
+    }
+
+    .footer__column {
+        flex: 1;
+        min-width: 200px;
+    }
+
+    /* Products page responsive on medium tablets */
+    #products .grid.grid--2 {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+
+    #products .grid.grid--2 .reveal:nth-child(1) > div > div:nth-child(2) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #products .grid.grid--2 .reveal:nth-child(1) > div > div:nth-child(2) > div img {
+        height: 200px !important;
+    }
+
+    .form__input,
+    .form__textarea {
+        font-size: 0.9375rem;
+    }
+
+    /* Civil Master section on medium devices */
+    #civil-master .grid.grid--2.flex--center {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-6);
+    }
+
+    #civil-master .card img[src*="CivilMaster"] {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 300px;
+        object-fit: cover !important;
+    }
+
+    /* Marketplace cards on tablet */
+    .card {
+        padding: var(--space-4);
+    }
+
+    .card__title {
+        font-size: 1.25rem;
+    }
+
+    .card__description {
+        font-size: 0.875rem;
     }
 }
 
@@ -1110,12 +1355,111 @@ a:hover {
         grid-template-columns: repeat(3, 1fr);
     }
 
+    .grid--3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
     .hero__symbol {
         max-width: 400px;
     }
 
     .hero__logo-img {
         max-width: 350px;
+    }
+
+    .section--hero {
+        padding: var(--space-26) 0;
+        padding-top: var(--space-32);
+    }
+
+    /* Contact page responsive for large devices */
+    .grid.grid--2.flex--center {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-8);
+    }
+
+    /* Future innovations grid on large tablets */
+    #future .grid.grid--3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Resources page responsive on large tablets */
+    #quick-access .grid.grid--4 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #documentation .grid.grid--3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #user-manuals .grid.grid--2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #tutorials .grid.grid--3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #help-center .grid.grid--3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #downloads .grid.grid--2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Footer responsive on large tablets */
+    .footer__container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .footer__brand {
+        flex: 0 0 auto;
+        max-width: 350px;
+    }
+
+    .footer__links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-left: auto;
+    }
+
+    .footer__column {
+        flex: 1;
+        min-width: 220px;
+    }
+
+    /* Products page responsive on large tablets */
+    #products .grid.grid--2 {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-8);
+    }
+
+    #products .grid.grid--2 .reveal:nth-child(1) > div > div:nth-child(2) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #products .grid.grid--2 .reveal:nth-child(1) > div > div:nth-child(2) > div img {
+        height: 220px !important;
+    }
+
+    .form__input,
+    .form__textarea {
+        font-size: 1rem;
+    }
+
+    /* Civil Master section on large devices */
+    #civil-master .grid.grid--2.flex--center {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-8);
+    }
+
+    #civil-master .card img[src*="CivilMaster"] {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 350px;
+        object-fit: cover !important;
     }
 }
 
@@ -1128,20 +1472,144 @@ a:hover {
 
 /* Mobile-specific adjustments */
 @media (max-width: 768px) {
-    /* Stack hero content and symbol vertically */
+    /* Contact page - stack form and info card */
     .grid.grid--2.flex--center {
+        display: flex;
         flex-direction: column;
+        gap: var(--space-6);
+    }
+
+    /* Product detailed sections on mobile */
+    #civil-master .grid.grid--2.flex--center,
+    #talktrade .grid.grid--2.flex--center,
+    #products .grid.grid--2.flex--center {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+
+    /* Product sections on mobile */
+    #products h3,
+    #talktrade h3 {
+        font-size: 1rem;
+    }
+
+    #products .btn,
+    #talktrade .btn {
+        width: 100%;
         text-align: center;
     }
 
+    #products div[style*="flex-direction: column"],
+    #talktrade div[style*="flex-direction: column"] {
+        gap: var(--space-2);
+    }
+
+    /* Future innovations grid on mobile */
+    #future .grid.grid--3 {
+        grid-template-columns: 1fr;
+    }
+
+    #future .card {
+        padding: var(--space-4);
+    }
+
+    /* Resources page responsive on mobile */
+    #quick-access .grid.grid--4 {
+        grid-template-columns: 1fr;
+    }
+
+    #documentation .grid.grid--3 {
+        grid-template-columns: 1fr;
+    }
+
+    #user-manuals .grid.grid--2 {
+        grid-template-columns: 1fr;
+    }
+
+    #faqs .accordion {
+        max-width: 100%;
+    }
+
+    #tutorials .grid.grid--3 {
+        grid-template-columns: 1fr;
+    }
+
+    #help-center .grid.grid--3 {
+        grid-template-columns: 1fr;
+    }
+
+    #downloads .grid.grid--2 {
+        grid-template-columns: 1fr;
+    }
+
+    /* Contact form on mobile */
+    .form {
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .form__group {
+        margin-bottom: var(--space-3);
+    }
+
+    .form__label {
+        font-size: 0.875rem;
+        margin-bottom: var(--space-1);
+    }
+
+    .form__input,
+    .form__textarea {
+        font-size: 1rem;
+        padding: var(--space-3);
+        min-height: 48px;
+    }
+
+    .form__textarea {
+        min-height: 120px;
+    }
+
+    .form button {
+        width: 100%;
+        padding: var(--space-3) var(--space-4);
+        font-size: 1rem;
+    }
+
+    /* Contact info card on mobile */
+    .card {
+        padding: var(--space-4);
+    }
+
+    .card[style*="padding"] {
+        padding: var(--space-4) !important;
+    }
+
+    /* Contact info items on mobile */
+    .card h3 {
+        font-size: 1.25rem;
+        margin-bottom: var(--space-3);
+    }
+
+    .card h4 {
+        font-size: 1rem;
+        margin-bottom: var(--space-1);
+    }
+
+    .card p {
+        font-size: 0.875rem;
+    }
+
+    /* Social buttons in contact card on mobile */
+    .card .btn {
+        padding: var(--space-2) var(--space-3);
+        font-size: 0.875rem;
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    /* Stack hero content vertically */
     .hero__content {
         order: 2;
         text-align: center;
-    }
-
-    .hero__symbol {
-        order: 1;
-        margin-bottom: var(--space-6);
     }
 
     /* Adjust spacing for stacked layout */
@@ -1152,11 +1620,189 @@ a:hover {
     /* Ensure buttons are full width on mobile */
     .hero__actions,
     .hero__buttons {
-        gap: var(--space-3);
+        gap: var(--space-4);
+        margin-top: var(--space-4);
+    }
+
+    .hero__actions .btn,
+    .hero__buttons .btn {
+        width: 100%;
+        padding: var(--space-3) var(--space-4);
+        font-size: 1rem;
+    }
+
+    /* Products grid - single column on mobile */
+    .grid.grid--2.gap-8 {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+
+    /* Marketplace grid - single column on mobile */
+    .grid.grid--3.gap-6 {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+
+    /* Product cards on mobile */
+    .card {
+        padding: var(--space-4);
+    }
+
+    /* Product card content on mobile */
+    .card h3 {
+        font-size: 1.25rem;
+    }
+
+    .card p {
+        font-size: 0.875rem;
+    }
+
+    /* Marketplace card buttons on mobile */
+    .card .btn {
+        width: 100%;
+        font-size: 0.875rem;
+        padding: var(--space-2) var(--space-3);
+    }
+
+    /* Footer social links on mobile */
+    .footer__social {
+        gap: var(--space-2);
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .footer__social-link {
+        width: 36px;
+        height: 36px;
+        flex-shrink: 0;
+    }
+
+    /* Products page quick links and social media on mobile */
+    #products .btn--small,
+    .btn--small {
+        padding: 6px 10px !important;
+        font-size: 0.75rem !important;
+        gap: 6px !important;
+        border-radius: 6px !important;
+        flex: 0 0 auto !important;
+        min-width: auto !important;
+        max-width: fit-content !important;
+        display: inline-flex !important;
+    }
+
+    #products .btn--small svg,
+    .btn--small svg {
+        width: 12px !important;
+        height: 12px !important;
+    }
+
+    #products .btn--small,
+    .btn--small {
+        white-space: nowrap !important;
+    }
+
+    /* Products page section padding on mobile */
+    #products {
+        padding-top: var(--space-12);
+    }
+
+    #products .section__header {
+        text-align: center;
+    }
+
+    /* Products page screenshots responsive on mobile */
+    #products .grid.grid--2 .reveal:nth-child(1) > div > div:nth-child(2) {
+        grid-template-columns: 1fr;
+    }
+
+    #products .grid.grid--2 .reveal:nth-child(1) > div > div:nth-child(2) > div img {
+        height: 180px !important;
+    }
+
+    /* Products page spacing on mobile */
+    #products .reveal > div {
+        margin-bottom: var(--space-4);
+    }
+
+    #products h3 {
+        font-size: 1.125rem;
+    }
+
+    /* Products page main grid on mobile */
+    #products .grid.grid--2 {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+
+    /* Action buttons on mobile */
+    .hero__actions,
+    .card .btn {
+        flex-wrap: wrap;
+    }
+
+    .hero__actions .btn,
+    .card .btn {
+        flex: 1 1 auto;
+        min-width: 120px;
+    }
+
+    /* Contact page responsive */
+    .grid.grid--2.flex--center {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+
+    /* Contact form on mobile */
+    .form__input,
+    .form__textarea {
+        font-size: 1rem;
+        padding: var(--space-3);
+    }
+
+    .form__label {
+        font-size: 0.875rem;
+    }
+
+    /* Contact info card on mobile */
+    .card[style*="padding"] {
+        padding: var(--space-4) !important;
+    }
+
+    /* Social buttons in contact card on mobile */
+    .card .btn {
+        padding: var(--space-2) var(--space-3);
+        font-size: 0.875rem;
+    }
+
+    /* FAQ accordion on mobile */
+    .accordion__header {
+        font-size: 0.9375rem;
+        padding: var(--space-3);
+    }
+
+    .accordion__content {
+        font-size: 0.875rem;
+        padding: var(--space-3);
+    }
+
+    /* Map section on mobile */
+    .card[style*="height: 400px"] {
+        height: 300px !important;
+    }
+
+    /* CTA section on mobile */
+    .flex.flex--center.flex--wrap {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .flex.flex--center.flex--wrap .btn {
+        width: 100%;
+        text-align: center;
     }
 
     /* Navbar mobile adjustments */
-    .navbar__nav {
+    .navbar__menu {
         display: none;
     }
 
@@ -1165,7 +1811,7 @@ a:hover {
     }
 
     /* Mobile menu active state */
-    .navbar__nav.active {
+    .navbar__menu.navbar__menu--open {
         display: flex;
         flex-direction: column;
         position: absolute;
@@ -1178,9 +1824,92 @@ a:hover {
         z-index: var(--z-dropdown);
     }
 
-    .navbar__nav.active .navbar__link {
+    .navbar__menu.navbar__menu--open .navbar__link {
         padding: var(--space-3) 0;
         border-bottom: 1px solid var(--color-soft-gray);
+    }
+
+    /* Contact section title on mobile */
+    .section__title {
+        font-size: 1.5rem;
+    }
+
+    .section__subtitle {
+        font-size: 0.875rem;
+    }
+
+    .section__description {
+        font-size: 0.9375rem;
+    }
+
+    /* Contact info icons on mobile */
+    .card div[style*="width: 48px"] {
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    .card div[style*="width: 48px"] svg {
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+    /* Product screenshots on mobile */
+    .card img[src*="CivilMaster"],
+    .card img[src*="TalkTrade"] {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 250px;
+        object-fit: cover !important;
+    }
+
+    /* Product screenshot containers on mobile */
+    .card div[style*="background: var(--color-soft-gray)"] {
+        padding: var(--space-4) !important;
+    }
+
+    .card div[style*="background: var(--color-soft-gray)"] img {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+
+    /* Civil Master section social media on mobile */
+    #civil-master .card div[style*="border-top"] {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #civil-master .card div[style*="border-top"] h4 {
+        font-size: 0.875rem;
+        text-align: center;
+    }
+
+    #civil-master .card div[style*="border-top"] div[style*="display: flex"] {
+        justify-content: center;
+        gap: var(--space-2);
+    }
+
+    #civil-master .card div[style*="border-top"] a {
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    #civil-master .card div[style*="border-top"] a svg {
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+    /* Adjust hero section for mobile without symbol */
+    .section--hero {
+        padding: var(--space-28) 0;
+        padding-top: var(--space-36);
+        min-height: 90vh;
+    }
+
+    .hero__content {
+        max-width: 100%;
+        min-height: 500px;
+        padding: var(--space-8) 0;
+        margin-top: var(--space-12);
     }
 }
 
@@ -1197,5 +1926,122 @@ a:hover {
 
     .hero__logo-img {
         max-width: 300px;
+    }
+}
+
+/* Extra Small Devices (very small phones, max-width: 480px) */
+@media (max-width: 480px) {
+    /* Contact form on very small screens */
+    .form__input,
+    .form__textarea {
+        font-size: 0.9375rem;
+        padding: var(--space-2) var(--space-3);
+        min-height: 44px;
+    }
+
+    .form__label {
+        font-size: 0.8125rem;
+    }
+
+    .form button {
+        padding: var(--space-3) var(--space-4);
+        font-size: 0.9375rem;
+    }
+
+    /* Contact info card on very small screens */
+    .card {
+        padding: var(--space-3);
+    }
+
+    .card[style*="padding"] {
+        padding: var(--space-3) !important;
+    }
+
+    .card h3 {
+        font-size: 1.125rem;
+    }
+
+    .card h4 {
+        font-size: 0.9375rem;
+    }
+
+    .card p {
+        font-size: 0.8125rem;
+    }
+
+    /* Social buttons on very small screens */
+    .card .btn {
+        padding: var(--space-2);
+        font-size: 0.8125rem;
+        min-width: 40px;
+        min-height: 40px;
+    }
+
+    /* Contact info icons on very small screens */
+    .card div[style*="width: 48px"] {
+        width: 36px !important;
+        height: 36px !important;
+    }
+
+    .card div[style*="width: 48px"] svg {
+        width: 18px !important;
+        height: 18px !important;
+    }
+
+    /* Section titles on very small screens */
+    .section__title {
+        font-size: 1.25rem;
+    }
+
+    .section__subtitle {
+        font-size: 0.8125rem;
+    }
+
+    .section__description {
+        font-size: 0.875rem;
+    }
+
+    /* Hero section on very small screens */
+    .hero__title {
+        font-size: 1.75rem;
+    }
+
+    /* FAQ accordion on very small screens */
+    .accordion__header {
+        font-size: 0.875rem;
+        padding: var(--space-2) var(--space-3);
+    }
+
+    .accordion__content {
+        font-size: 0.8125rem;
+        padding: var(--space-2) var(--space-3);
+    }
+
+    /* Map section on very small screens */
+    .card[style*="height: 400px"] {
+        height: 250px !important;
+    }
+
+    .card[style*="height: 350px"] {
+        height: 200px !important;
+    }
+
+    /* Product screenshots on mobile */
+    .card img[src*="CivilMaster"],
+    .card img[src*="TalkTrade"] {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 200px;
+        object-fit: cover !important;
+    }
+
+    /* Product screenshot containers on mobile */
+    .card div[style*="background: var(--color-soft-gray)"] {
+        padding: var(--space-3) !important;
+    }
+
+    .card div[style*="background: var(--color-soft-gray)"] img {
+        max-width: 100% !important;
+        height: auto !important;
     }
 }

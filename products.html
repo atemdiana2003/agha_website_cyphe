@@ -50,10 +50,12 @@
                 <li><a href="index.html" class="navbar__link">Home</a></li>
                 <li><a href="about.html" class="navbar__link">About</a></li>
                 <li><a href="products.html" class="navbar__link navbar__link--active">Products</a></li>
+                <li><a href="marketplace.html" class="navbar__link">Marketplace</a></li>
                 <li><a href="services.html" class="navbar__link">Services</a></li>
                 <li><a href="impact.html" class="navbar__link">Impact</a></li>
                 <li><a href="careers.html" class="navbar__link">Careers</a></li>
                 <li><a href="newsroom.html" class="navbar__link">Newsroom</a></li>
+                <li><a href="resources.html" class="navbar__link">Resources</a></li>
                 <li><a href="contact.html" class="navbar__link">Contact</a></li>
                 <li>
                     <button class="theme-toggle" aria-label="Toggle dark mode">
@@ -85,90 +87,89 @@
         </div>
 
         <div class="container container--content">
-            <div class="grid grid--2 flex--center">
-                <div class="hero__content text-center">
-                    <h1 class="reveal">
-                        Our <span class="text-gradient">Products</span>
-                    </h1>
-                    <p class="section__description reveal" style="max-width: 700px; margin: 0 auto var(--space-6);">
-                        Innovative digital solutions designed to transform communities, streamline operations, and create
-                        meaningful impact.
-                    </p>
-                </div>
-                <div class="hero__symbol reveal">
-                    <img src="symbol.png" alt="AGHA Symbol" class="hero__logo-img">
-                </div>
+            <div class="hero__content text-center reveal">
+                <h1 class="reveal">
+                    Our <span class="text-gradient">Products</span>
+                </h1>
+                <p class="section__description reveal" style="max-width: 700px; margin: 0 auto var(--space-6);">
+                    Innovative digital solutions designed to transform communities, streamline operations, and create
+                    meaningful impact.
+                </p>
             </div>
         </div>
     </section>
 
-    <!-- Civil Master Section -->
-    <section class="section" id="civil-master" style="padding-top: var(--space-20);">
+    <!-- Products Section -->
+    <section class="section" id="products" style="padding-top: var(--space-20);">
         <div class="container container--content">
-            <div class="grid grid--2 flex--center">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Our Products</p>
+                <h2 class="section__title">Civil <span class="text-gradient">Master</span></h2>
+                <p class="section__description">Civil Master is a comprehensive civil management platform designed to streamline community operations and enhance citizen engagement through digital transformation.</p>
+            </div>
+
+            <div class="grid grid--2 flex--center gap-8">
                 <div class="reveal">
-                    <div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
-                        <div style="width: 80px; height: 80px; border-radius: var(--radius-md); background: var(--gradient-primary); display: flex; align-items: center; justify-content: center;">
-                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                                <path d="M3 21h18M5 21V7l8-4 8 4v14M8 21v-9a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v9"/>
-                            </svg>
+                    <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Product Screenshots</h3>
+                    <div style="background: var(--color-soft-gray); border-radius: var(--radius-lg); padding: var(--space-4); text-align: center;">
+                        <div style="margin-bottom: var(--space-4);">
+                            <img src="assets/images/products/CivilMaster.png" alt="Civil Master Logo" style="max-width: 100px; height: auto; margin: 0 auto;">
                         </div>
-                        <div>
-                            <p class="section__subtitle" style="margin-bottom: 0;">Flagship Product</p>
-                            <div style="display: flex; gap: var(--space-3); align-items: center; margin-top: var(--space-1);">
-                                <span style="background: var(--gradient-primary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">v2.5.0</span>
-                                <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Active</span>
+                        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-3);">
+                            <div>
+                                <img src="assets/images/products/screenshot1.jpeg" alt="Civil Master Dashboard" style="max-width: 100%; height: 200px; border-radius: var(--radius-md); width: 100%; object-fit: cover; margin: 0 auto;">
+                                <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: var(--space-2);">Dashboard Overview</p>
+                            </div>
+                            <div>
+                                <img src="assets/images/products/screenshot2.jpeg" alt="Civil Master Permits" style="max-width: 100%; height: 200px; border-radius: var(--radius-md); width: 100%; object-fit: cover; margin: 0 auto;">
+                                <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: var(--space-2);">Permit Management</p>
+                            </div>
+                            <div>
+                                <img src="assets/images/products/screenshot3.jpeg" alt="Civil Master Services" style="max-width: 100%; height: 200px; border-radius: var(--radius-md); width: 100%; object-fit: cover; margin: 0 auto;">
+                                <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: var(--space-2);">Service Requests</p>
+                            </div>
+                            <div>
+                                <img src="assets/images/products/screenshot4.jpeg" alt="Civil Master Notifications" style="max-width: 100%; height: 200px; border-radius: var(--radius-md); width: 100%; object-fit: cover; margin: 0 auto;">
+                                <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: var(--space-2);">Community Notifications</p>
+                            </div>
+                            <div>
+                                <img src="assets/images/products/screenshot5.jpeg" alt="Civil Master Reports" style="max-width: 100%; height: 200px; border-radius: var(--radius-md); width: 100%; object-fit: cover; margin: 0 auto;">
+                                <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: var(--space-2);">Reports & Analytics</p>
                             </div>
                         </div>
                     </div>
-                    
-                    <h2 class="section__title">Civil <span class="text-gradient">Master</span></h2>
-                    <p class="section__description mb-4">Civil Master is a comprehensive civil management platform
-                        designed to streamline community operations and enhance citizen engagement through digital
-                        transformation.</p>
-                    <p class="section__description mb-4">From permit management to service requests, from community
-                        notifications to resource allocation, Civil Master provides a unified platform for efficient
-                        civil administration.</p>
+                </div>
 
-                    <div class="mb-4">
-                        <h4 style="margin-bottom: var(--space-2);">Key Features:</h4>
+                <div class="reveal">
+                    <div style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Key Features:</h3>
                         <ul style="list-style: none; padding: 0;">
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Digital Permit Management
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Real-time Service Requests
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Community Notifications
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Resource Allocation System
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Analytics & Reporting Dashboard
@@ -176,29 +177,23 @@
                         </ul>
                     </div>
 
-                    <div class="mb-4">
-                        <h4 style="margin-bottom: var(--space-2);">Benefits:</h4>
+                    <div style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Benefits:</h3>
                         <ul style="list-style: none; padding: 0;">
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 40% faster permit processing
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Improved citizen satisfaction
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Cost-effective operations
@@ -206,128 +201,134 @@
                         </ul>
                     </div>
 
-                    <div class="mb-4">
-                        <h4 style="margin-bottom: var(--space-2);">Supported Platforms:</h4>
+                    <div style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Supported Platforms:</h3>
                         <div style="display: flex; gap: var(--space-2); flex-wrap: wrap;">
-                            <span style="background: var(--color-soft-gray); padding: 6px 12px; border-radius: 20px; font-size: 0.875rem;">Web</span>
-                            <span style="background: var(--color-soft-gray); padding: 6px 12px; border-radius: 20px; font-size: 0.875rem;">iOS</span>
-                            <span style="background: var(--color-soft-gray); padding: 6px 12px; border-radius: 20px; font-size: 0.875rem;">Android</span>
-                            <span style="background: var(--color-soft-gray); padding: 6px 12px; border-radius: 20px; font-size: 0.875rem;">Windows</span>
+                            <a href="https://play.google.com/store/apps/details?id=app.rene.civil_master" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">Request Demo</a>
+                            <a href="resources.html" class="btn btn--secondary">Documentation</a>
                         </div>
                     </div>
 
-                    <div style="display: flex; gap: var(--space-2); flex-wrap: wrap;">
-                        <a href="https://play.google.com/store/apps/details?id=app.rene.civil_master" class="btn btn--primary btn-animated ripple">
-                            Request Demo
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <line x1="5" y1="12" x2="19" y2="12" />
-                                <polyline points="12 5 19 12 12 19" />
-                            </svg>
-                        </a>
-                        <a href="resources.html" class="btn btn--secondary">
-                            Documentation
-                        </a>
-                    </div>
-
-                    <!-- Interactive Links -->
-                    <div style="margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--color-soft-gray);">
-                        <h4 style="margin-bottom: var(--space-2);">Quick Links:</h4>
-                        <div style="display: flex; flex-wrap: wrap; gap: var(--space-2);">
-                            <a href="#" class="btn btn--small" style="background: var(--color-soft-gray); color: var(--color-deep-navy);">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <div style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Quick Links:</h3>
+                        <div style="display: flex; gap: var(--space-2); flex-wrap: wrap;">
+                            <a href="civil-master.html" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <circle cx="12" cy="12" r="10"/>
                                     <line x1="2" y1="12" x2="22" y2="12"/>
                                     <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
                                 </svg>
-                                Official Website
+                                Website
                             </a>
-                            <a href="#" class="btn btn--small" style="background: var(--color-soft-gray); color: var(--color-deep-navy);">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <a href="https://play.google.com/store/apps/details?id=app.rene.civil_master" class="btn btn--secondary btn--small" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
                                     <line x1="12" y1="18" x2="12.01" y2="18"/>
                                 </svg>
-                                Mobile App
+                                Mobile
                             </a>
-                            <a href="https://play.google.com/store/apps/details?id=app.rene.civil_master" class="btn btn--small" style="background: var(--color-soft-gray); color: var(--color-deep-navy);">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
-                                    <line x1="3" y1="9" x2="21" y2="9"/>
-                                    <line x1="9" y1="21" x2="9" y2="9"/>
+                            <a href="https://play.google.com/store/apps/details?id=app.rene.civil_master" class="btn btn--secondary btn--small" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                    <line x1="8" y1="21" x2="16" y2="21"/>
+                                    <line x1="12" y1="17" x2="12" y2="21"/>
                                 </svg>
-                                Web App
+                                Web
                             </a>
-                            <a href="#" class="btn btn--small" style="background: var(--color-soft-gray); color: var(--color-deep-navy);">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <a href="https://play.google.com/store/apps/details?id=app.rene.civil_master" class="btn btn--secondary btn--small" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                                     <polyline points="7 10 12 15 17 10"/>
                                     <line x1="12" y1="15" x2="12" y2="3"/>
                                 </svg>
                                 Download
                             </a>
-                            <a href="https://play.google.com/store/apps/details?id=app.rene.civil_master" class="btn btn--small" style="background: var(--color-soft-gray); color: var(--color-deep-navy);">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
-                                    <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                            <a href="contact.html?subject=Demo Request: Civil Master" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="5 3 19 12 5 21 5 3"/>
                                 </svg>
-                                Live Demo
+                                Demo
+                            </a>
+                            <a href="resources.html" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                    <polyline points="14 2 14 8 20 8"/>
+                                    <line x1="16" y1="13" x2="8" y2="13"/>
+                                    <line x1="16" y1="17" x2="8" y2="17"/>
+                                    <polyline points="10 9 9 9 8 9"/>
+                                </svg>
+                                Guide
+                            </a>
+                            <a href="contact.html?subject=Support Request: Civil Master" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                                </svg>
+                                Support
+                            </a>
+                            <a href="contact.html?subject=Customer Support: Civil Master" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                Help
                             </a>
                         </div>
                     </div>
 
-                    <!-- Social Media Links -->
-                    <div style="margin-top: var(--space-3);">
-                        <h4 style="margin-bottom: var(--space-2);">Follow AGHA:</h4>
-                        <div style="display: flex; gap: var(--space-2);">
-                            <a href="https://www.facebook.com/share/18WvGTKpFJ/?mibextid=wwXIfr" class="btn btn--small" style="background: #1877F2; color: white; border: none;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <div style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Connect With Us:</h3>
+                        <div style="display: flex; gap: var(--space-2); flex-wrap: wrap;">
+                            <a href="https://www.facebook.com/share/18WvGTKpFJ/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                                     <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
                                 </svg>
                                 Facebook
                             </a>
-                            <a href="https://x.com/agha237?s=11" class="btn btn--small" style="background: #1DA1F2; color: white; border: none;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            <a href="https://x.com/agha237?s=11" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
                                 </svg>
-                                Twitter
+                                X
                             </a>
-                            <a href="https://www.linkedin.com/in/civil-master-bb8795369?utm_source=share_via&utm_content=profile&utm_medium=member_ios" class="btn btn--small" style="background: #0077B5; color: white; border: none;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-                                    <rect x="2" y="9" width="4" height="12"/>
-                                    <circle cx="4" cy="4" r="2"/>
+                            <a href="https://www.linkedin.com/in/civil-master-bb8795369?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                    <rect x="2" y="9" width="4" height="12" />
+                                    <circle cx="4" cy="4" r="2" />
                                 </svg>
                                 LinkedIn
                             </a>
-                            <a href="https://youtube.com/@civilmaster-r2i?si=H4EfSRiA9gNxaCHY" class="btn btn--small" style="background: #FF0000; color: white; border: none;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <a href="https://instagram.com/agha_technologies" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                                </svg>
+                                Instagram
+                            </a>
+                            <a href="https://youtube.com/@civilmaster-r2i?si=H4EfSRiA9gNxaCHY" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                                     <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
                                     <polygon points="9.75 15.02 15.5 11.25 9.75 7.48 9.75 15.02" fill="white"/>
                                 </svg>
                                 YouTube
                             </a>
-                            <a href="https://www.tiktok.com/@agha.teq?_r=1&_t=ZN-97qCCKgM7y2" class="btn btn--small" style="background: #000000; color: white; border: none;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="white" stroke="currentColor" stroke-width="2">
-                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            <a href="https://github.com/agha-technologies" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                </svg>
+                                GitHub
+                            </a>
+                            <a href="https://www.tiktok.com/@agha.teq?_r=1&_t=ZN-97qCCKgM7y2" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
                                 </svg>
                                 TikTok
                             </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="reveal">
-                    <div class="card hover-lift">
-                        <img src="assets/images/products/CivilMaster.png" alt="Civil Master Dashboard" style="width: 100%; height: auto; max-height: 400px; border-radius: var(--radius-md) var(--radius-md) 0 0; object-fit: contain;">
-                        <div style="padding: var(--space-4);">
-                            <h4 style="margin-bottom: var(--space-2);">Product Screenshots</h4>
-                            <div class="grid grid--3 gap-2">
-                                <img src="assets/images/products/screenshot9.jpeg" alt="Civil Master Screenshot 1" style="aspect-ratio: auto; background: var(--color-soft-gray); border-radius: var(--radius-sm); object-fit: contain; width: 100%; height: auto;">
-                                <img src="assets/images/products/screenshot10.jpeg" alt="Civil Master Screenshot 2" style="aspect-ratio: auto; background: var(--color-soft-gray); border-radius: var(--radius-sm); object-fit: contain; width: 100%; height: auto;">
-                                <img src="assets/images/products/screenshot1.jpeg" alt="Civil Master Screenshot 3" style="aspect-ratio: auto; background: var(--color-soft-gray); border-radius: var(--radius-sm); object-fit: contain; width: 100%; height: auto;">
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -336,85 +337,54 @@
     </section>
 
     <!-- TalkTrade Section -->
-    <section class="section bg-soft-gray" id="talktrade">
+    <section class="section" id="talktrade" style="padding-top: var(--space-20);">
         <div class="container container--content">
-            <div class="grid grid--2 flex--center">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Our Products</p>
+                <h2 class="section__title">Talk<span class="text-gradient">Trade</span></h2>
+                <p class="section__description">TalkTrade is a revolutionary communication and trading platform that connects businesses, communities, and individuals in a seamless digital ecosystem.</p>
+                <p class="section__description">Facilitate trade, enable real-time communication, and build business relationships with our comprehensive platform designed for the modern digital economy.</p>
+            </div>
+
+            <div class="grid grid--2 flex--center gap-8">
                 <div class="reveal">
-                    <div class="card hover-lift">
-                        <img src="assets/images/products/TalkTrade.png" alt="TalkTrade Interface" style="width: 100%; height: auto; max-height: 400px; border-radius: var(--radius-md) var(--radius-md) 0 0; object-fit: cover;">
-                        <div style="padding: var(--space-4);">
-                            <h4 style="margin-bottom: var(--space-2);">Product Screenshots</h4>
-                            <div class="grid grid--3 gap-2">
-                                <img src="assets/images/products/screenshot4.jpeg" alt="TalkTrade Screenshot 1" style="aspect-ratio: 16/9; background: var(--color-soft-gray); border-radius: var(--radius-sm); object-fit: cover; width: 100%;">
-                                <img src="assets/images/products/screenshot5.jpeg" alt="TalkTrade Screenshot 2" style="aspect-ratio: 16/9; background: var(--color-soft-gray); border-radius: var(--radius-sm); object-fit: cover; width: 100%;">
-                                <img src="assets/images/products/screenshot6.jpeg" alt="TalkTrade Screenshot 3" style="aspect-ratio: 16/9; background: var(--color-soft-gray); border-radius: var(--radius-sm); object-fit: cover; width: 100%;">
-                            </div>
-                        </div>
+                    <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Product Screenshots</h3>
+                    <div style="background: var(--color-soft-gray); border-radius: var(--radius-lg); padding: var(--space-6); text-align: center;">
+                        <img src="TalkTrade.png" alt="TalkTrade App" style="max-width: 100%; height: auto; border-radius: var(--radius-md); margin-bottom: var(--space-4); width: 100%; object-fit: cover;">
+                        <p style="font-size: 0.875rem; color: var(--text-secondary);">TalkTrade Interface</p>
                     </div>
                 </div>
 
                 <div class="reveal">
-                    <div style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
-                        <div style="width: 80px; height: 80px; border-radius: var(--radius-md); background: var(--gradient-primary); display: flex; align-items: center; justify-content: center;">
-                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-                                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                            </svg>
-                        </div>
-                        <div>
-                            <p class="section__subtitle" style="margin-bottom: 0;">Communication Platform</p>
-                            <div style="display: flex; gap: var(--space-2); align-items: center; margin-top: var(--space-1);">
-                                <span style="background: var(--gradient-primary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">v1.8.0</span>
-                                <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <h2 class="section__title">Talk<span class="text-gradient">Trade</span></h2>
-                    <p class="section__description mb-4">TalkTrade is a revolutionary communication and trading platform
-                        that connects businesses, communities, and individuals in a seamless digital ecosystem.</p>
-                    <p class="section__description mb-4">Facilitate trade, enable real-time communication, and build
-                        business relationships with our comprehensive platform designed for the modern digital economy.
-                    </p>
-
-                    <div class="mb-4">
-                        <h4 style="margin-bottom: var(--space-2);">Key Features:</h4>
+                    <div style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Key Features:</h3>
                         <ul style="list-style: none; padding: 0;">
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Real-time Messaging
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Secure Trading Platform
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Business Directory
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Market Analytics
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F80FF" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Secure Payment Integration
@@ -422,29 +392,23 @@
                         </ul>
                     </div>
 
-                    <div class="mb-4">
-                        <h4 style="margin-bottom: var(--space-2);">Benefits:</h4>
+                    <div style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Benefits:</h3>
                         <ul style="list-style: none; padding: 0;">
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Instant business connections
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Secure transactions
                             </li>
-                            <li
-                                style="margin-bottom: var(--space-1); display: flex; align-items: center; gap: var(--space-1);">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e"
-                                    stroke-width="2">
+                            <li style="margin-bottom: var(--space-2); display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2">
                                     <polyline points="20 6 9 17 4 12" />
                                 </svg>
                                 Market insights and analytics
@@ -452,115 +416,159 @@
                         </ul>
                     </div>
 
-                    <div class="mb-4">
-                        <h4 style="margin-bottom: var(--space-2);">Supported Platforms:</h4>
+                    <div style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Supported Platforms:</h3>
                         <div style="display: flex; gap: var(--space-2); flex-wrap: wrap;">
-                            <span style="background: var(--color-soft-gray); padding: 6px 12px; border-radius: 20px; font-size: 0.875rem;">Web</span>
-                            <span style="background: var(--color-soft-gray); padding: 6px 12px; border-radius: 20px; font-size: 0.875rem;">iOS</span>
-                            <span style="background: var(--color-soft-gray); padding: 6px 12px; border-radius: 20px; font-size: 0.875rem;">Android</span>
+                            <a href="contact.html?subject=Demo Request: TalkTrade" class="btn btn--secondary">Request Demo</a>
+                            <a href="resources.html" class="btn btn--secondary">Documentation</a>
                         </div>
                     </div>
 
-                    <div style="display: flex; gap: var(--space-2); flex-wrap: wrap;">
-                        <a href="contact.html" class="btn btn--primary btn-animated ripple">
-                            Request Demo
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2">
-                                <line x1="5" y1="12" x2="19" y2="12" />
-                                <polyline points="12 5 19 12 12 19" />
-                            </svg>
-                        </a>
-                        <a href="resources.html" class="btn btn--secondary">
-                            Documentation
-                        </a>
-                    </div>
-
-                    <!-- Interactive Links -->
-                    <div style="margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--color-soft-gray);">
-                        <h4 style="margin-bottom: var(--space-2);">Quick Links:</h4>
-                        <div style="display: flex; flex-wrap: wrap; gap: var(--space-2);">
-                            <a href="contact.html?subject=Official Website: Civil Master" class="btn btn--small" style="background: var(--color-soft-gray); color: var(--color-deep-navy);">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <div style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Quick Links:</h3>
+                        <div style="display: flex; gap: var(--space-2); flex-wrap: wrap;">
+                            <a href="talktrade.html" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <circle cx="12" cy="12" r="10"/>
                                     <line x1="2" y1="12" x2="22" y2="12"/>
                                     <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
                                 </svg>
-                                Official Website
+                                Website
                             </a>
-                            <a href="contact.html?subject=Mobile App: Civil Master" class="btn btn--small" style="background: var(--color-soft-gray); color: var(--color-deep-navy);">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <a href="contact.html?subject=Mobile App: TalkTrade" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
                                     <line x1="12" y1="18" x2="12.01" y2="18"/>
                                 </svg>
-                                Mobile App
+                                Mobile
                             </a>
-                            <a href="https://play.google.com/store/apps/details?id=app.rene.civil_master" class="btn btn--small" style="background: var(--color-soft-gray); color: var(--color-deep-navy);">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
-                                    <line x1="3" y1="9" x2="21" y2="9"/>
-                                    <line x1="9" y1="21" x2="9" y2="9"/>
+                            <a href="contact.html?subject=Web App: TalkTrade" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                    <line x1="8" y1="21" x2="16" y2="21"/>
+                                    <line x1="12" y1="17" x2="12" y2="21"/>
                                 </svg>
-                                Web App
+                                Web
                             </a>
-                            <a href="contact.html?subject=Download: Civil Master" class="btn btn--small" style="background: var(--color-soft-gray); color: var(--color-deep-navy);">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <a href="contact.html?subject=Download: TalkTrade" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                                     <polyline points="7 10 12 15 17 10"/>
                                     <line x1="12" y1="15" x2="12" y2="3"/>
                                 </svg>
                                 Download
                             </a>
-                            <a href="https://play.google.com/store/apps/details?id=app.rene.civil_master" class="btn btn--small" style="background: var(--color-soft-gray); color: var(--color-deep-navy);">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
-                                    <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                            <a href="contact.html?subject=Demo Request: TalkTrade" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="5 3 19 12 5 21 5 3"/>
                                 </svg>
-                                Live Demo
+                                Demo
+                            </a>
+                            <a href="resources.html" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                    <polyline points="14 2 14 8 20 8"/>
+                                    <line x1="16" y1="13" x2="8" y2="13"/>
+                                    <line x1="16" y1="17" x2="8" y2="17"/>
+                                    <polyline points="10 9 9 9 8 9"/>
+                                </svg>
+                                Guide
+                            </a>
+                            <a href="contact.html?subject=Support Request: TalkTrade" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                                </svg>
+                                Support
+                            </a>
+                            <a href="contact.html?subject=Customer Support: TalkTrade" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                Help
                             </a>
                         </div>
                     </div>
 
-                    <!-- Social Media Links -->
-                    <div style="margin-top: var(--space-3);">
-                        <h4 style="margin-bottom: var(--space-2);">Follow AGHA:</h4>
-                        <div style="display: flex; gap: var(--space-2);">
-                            <a href="https://www.facebook.com/share/18WvGTKpFJ/?mibextid=wwXIfr" class="btn btn--small" style="background: #1877F2; color: white; border: none;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <div style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-3); font-size: 1.25rem;">Connect With Us:</h3>
+                        <div style="display: flex; gap: var(--space-2); flex-wrap: wrap;">
+                            <a href="https://www.facebook.com/share/18WvGTKpFJ/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                                     <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
                                 </svg>
                                 Facebook
                             </a>
-                            <a href="https://x.com/agha237?s=11" class="btn btn--small" style="background: #1DA1F2; color: white; border: none;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            <a href="https://x.com/agha237?s=11" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
                                 </svg>
-                                Twitter
+                                X
                             </a>
-                            <a href="https://www.linkedin.com/in/civil-master-bb8795369?utm_source=share_via&utm_content=profile&utm_medium=member_ios" class="btn btn--small" style="background: #0077B5; color: white; border: none;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-                                    <rect x="2" y="9" width="4" height="12"/>
-                                    <circle cx="4" cy="4" r="2"/>
+                            <a href="https://www.linkedin.com/in/civil-master-bb8795369?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                    <rect x="2" y="9" width="4" height="12" />
+                                    <circle cx="4" cy="4" r="2" />
                                 </svg>
                                 LinkedIn
                             </a>
-                            <a href="https://youtube.com/@civilmaster-r2i?si=H4EfSRiA9gNxaCHY" class="btn btn--small" style="background: #FF0000; color: white; border: none;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .465.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                            <a href="https://instagram.com/agha_technologies" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                                </svg>
+                                Instagram
+                            </a>
+                            <a href="https://youtube.com/@civilmaster-r2i?si=H4EfSRiA9gNxaCHY" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
                                     <polygon points="9.75 15.02 15.5 11.25 9.75 7.48 9.75 15.02" fill="white"/>
                                 </svg>
                                 YouTube
                             </a>
-                            <a href="https://www.tiktok.com/@agha.teq?_r=1&_t=ZN-97qCCKgM7y2" class="btn btn--small" style="background: #000000; color: white; border: none;">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="white" stroke="currentColor" stroke-width="2">
-                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            <a href="https://github.com/agha-technologies" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                </svg>
+                                GitHub
+                            </a>
+                            <a href="https://www.tiktok.com/@agha.teq?_r=1&_t=ZN-97qCCKgM7y2" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--small" style="display: flex; align-items: center; gap: var(--space-2);">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
                                 </svg>
                                 TikTok
                             </a>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="padding-top: var(--space-20);">
+        <div class="container container--content">
+            <div class="section__header reveal">
+                <p class="section__subtitle">Get Started</p>
+                <h2 class="section__title">Ready to <span class="text-gradient">Transform</span> Your Operations?</h2>
+                <p class="section__description">Contact us to learn more about our products or schedule a personalized demo.</p>
+                <div style="display: flex; gap: var(--space-3); justify-content: center; margin-top: var(--space-6);">
+                    <a href="contact.html" class="btn btn--primary btn--large btn-animated ripple">
+                        Contact Us
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </a>
+                    <a href="resources.html" class="btn btn--secondary btn--large">
+                        View Documentation
+                    </a>
                 </div>
             </div>
         </div>
@@ -572,8 +580,7 @@
             <div class="section__header reveal">
                 <p class="section__subtitle">Coming Soon</p>
                 <h2 class="section__title">Future <span class="text-gradient">Innovations</span></h2>
-                <p class="section__description">We're constantly developing new solutions to address emerging
-                    challenges.</p>
+                <p class="section__description">We're constantly developing new solutions to address emerging challenges.</p>
             </div>
 
             <div class="grid grid--3">
@@ -586,7 +593,7 @@
                         </svg>
                     </div>
                     <h3 class="card__title">AGHA Workspace</h3>
-                    <p class="card__description">A unified digital platform where ideas transform into real-world solutions. From planning and design to development and deployment, everything happens inside the workspace. Teams collaborate in real time, manage projects efficiently, and build scalable digital products.</p>
+                    <p class="card__description">A unified digital platform where ideas transform into real-world solutions. From planning and design to development and deployment, everything happens inside the workspace.</p>
                     <div style="margin-top: var(--space-2);">
                         <span style="background: #f59e0b; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">In Development</span>
                     </div>
@@ -629,6 +636,264 @@
                         <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
                     </div>
                 </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Bank Management System</h3>
+                    <p class="card__description">Comprehensive banking solution with account management, transaction processing, loan management, and regulatory compliance. Built for modern financial institutions.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10v6"/>
+                            <path d="M20 10a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6Z"/>
+                            <path d="M4 8V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2"/>
+                            <path d="M12 12v6"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">School Management System</h3>
+                    <p class="card__description">All-in-one educational platform with student management, grade tracking, attendance, scheduling, and parent communication. Transform your institution with digital excellence.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 6v6l4 2"/>
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M3 21h18"/>
+                            <path d="M5 21V7l8-4 8 4v14"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Hospital Management System</h3>
+                    <p class="card__description">Complete healthcare management with patient records, appointments, billing, pharmacy integration, and telemedicine capabilities. Enhance patient care with technology.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Pharmacy Management System</h3>
+                    <p class="card__description">Streamline pharmacy operations with inventory management, prescription processing, drug interactions, and regulatory compliance. Ensure safe and efficient service.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 21h18M5 21V7l8-4 8 4v14"/>
+                            <path d="M9 10a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2H9v-2Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Hotel Management System</h3>
+                    <p class="card__description">Complete hospitality solution with booking management, housekeeping, guest services, and revenue management. Deliver exceptional guest experiences.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                            <line x1="6" y1="1" x2="6" y2="4"/>
+                            <line x1="10" y1="1" x2="10" y2="4"/>
+                            <line x1="14" y1="1" x2="14" y2="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Restaurant Management System</h3>
+                    <p class="card__description">End-to-end restaurant management with POS, table reservations, kitchen display, inventory, and delivery integration. Optimize your restaurant operations.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7 10 12 15 17 10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Church Management System</h3>
+                    <p class="card__description">Manage your congregation with member tracking, event scheduling, donations, and communication tools. Focus on ministry while we handle the administration.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Inventory Management System</h3>
+                    <p class="card__description">Track and manage inventory across multiple locations with real-time updates, barcode scanning, and automated reorder points. Never run out of stock again.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">Payroll & HR System</h3>
+                    <p class="card__description">Comprehensive HR solution with payroll processing, employee management, time tracking, benefits administration, and compliance. Simplify your HR operations.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">CRM System</h3>
+                    <p class="card__description">Manage customer relationships with contact tracking, sales pipelines, marketing automation, and analytics. Build stronger customer connections.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                            <path d="M7 8h10M7 12h6"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">ERP System</h3>
+                    <p class="card__description">Enterprise resource planning integrating finance, supply chain, operations, and reporting. One platform to manage your entire business ecosystem.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10v6"/>
+                            <path d="M20 10a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6Z"/>
+                            <path d="M4 8V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2"/>
+                            <path d="M9 14h6"/>
+                            <path d="M12 11v6"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">LMS Platform</h3>
+                    <p class="card__description">Learning management system with course creation, student enrollment, progress tracking, and certification. Deliver engaging online learning experiences.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"/>
+                            <circle cx="20" cy="21" r="1"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">POS System</h3>
+                    <p class="card__description">Point of sale solution with barcode scanning, payment processing, receipt printing, and inventory sync. Fast, reliable, and easy to use.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
+
+                <div class="card hover-lift reveal">
+                    <div class="card__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"/>
+                            <circle cx="20" cy="21" r="1"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                            <path d="M16 11l-2 2-2-2"/>
+                            <path d="M12 13v6"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title">E-commerce Solutions</h3>
+                    <p class="card__description">Complete online store platform with product management, shopping cart, payment gateway, shipping integration, and analytics. Start selling online today.</p>
+                    <div style="margin-top: var(--space-2);">
+                        <span style="background: #22c55e; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem;">Coming Soon</span>
+                    </div>
+                    <div style="margin-top: var(--space-3);">
+                        <a href="contact.html" class="btn btn--primary btn--small">Get Notified</a>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -637,15 +902,12 @@
     <section class="section bg-soft-gray" id="cta">
         <div class="container container--content">
             <div class="text-center reveal">
-                <h2 class="section__title mb-4">Ready to Transform Your <span class="text-gradient">Community</span>?
-                </h2>
-                <p class="section__description mb-6" style="max-width: 600px; margin: 0 auto var(--space-6);">Let's
-                    discuss how our products can address your specific challenges and drive meaningful impact.</p>
+                <h2 class="section__title mb-4">Ready to Transform Your <span class="text-gradient">Community</span>?</h2>
+                <p class="section__description mb-6" style="max-width: 600px; margin: 0 auto var(--space-6);">Let's discuss how our products can address your specific challenges and drive meaningful impact.</p>
                 <div class="flex flex--center flex--wrap gap-4">
                     <a href="contact.html" class="btn btn--primary btn--large btn-animated ripple">
                         Schedule a Demo
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <line x1="5" y1="12" x2="19" y2="12" />
                             <polyline points="12 5 19 12 12 19" />
                         </svg>

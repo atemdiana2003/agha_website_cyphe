@@ -57,7 +57,9 @@
     }
     
     .section--hero {
-        padding: var(--space-8) 0 var(--space-6);
+        padding: var(--space-12) 0 var(--space-8);
+        padding-top: calc(var(--space-12) + 100px);
+        min-height: auto;
     }
     
     /* Better alignment */
@@ -133,7 +135,9 @@
     }
     
     .section--hero {
-        padding: var(--space-8) 0 var(--space-6);
+        padding: var(--space-12) 0 var(--space-8);
+        padding-top: calc(var(--space-12) + 100px);
+        min-height: auto;
     }
     
     .section--compact {
@@ -284,6 +288,9 @@
     
     .hero__content {
         padding: 0 var(--space-2);
+        overflow: visible;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
     }
     
     /* Form */
@@ -510,6 +517,8 @@
     
     .section--hero {
         padding: var(--space-12) 0 var(--space-8);
+        padding-top: calc(var(--space-12) + 110px);
+        min-height: auto;
     }
     
     /* Tablet-specific grid adjustments */
@@ -674,6 +683,8 @@
     
     .section--hero {
         padding: var(--space-16) 0 var(--space-10);
+        padding-top: calc(var(--space-16) + 120px);
+        min-height: auto;
     }
     
     /* Desktop-specific improvements */
@@ -826,6 +837,8 @@
     
     .section--hero {
         padding: var(--space-20) 0 var(--space-12);
+        padding-top: calc(var(--space-20) + 130px);
+        min-height: auto;
     }
     
     /* Large desktop container */
@@ -1253,6 +1266,9 @@
 @media (max-width: 768px) {
     .hero__content {
         text-align: center;
+        overflow: visible;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
     }
     
     .hero__buttons {
@@ -1262,6 +1278,11 @@
     
     .hero__buttons .btn {
         width: 100%;
+    }
+    
+    .section--hero {
+        padding-top: calc(var(--space-12) + 100px);
+        min-height: auto;
     }
 }
 
